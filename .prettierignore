@@ -1,9 +1,19 @@
 **/node_modules
 **/.next
 **/dist
+**/out
 **/coverage
+**/playwright-report
+**/test-results
 **/next-env.d.ts
-**/prisma/migrations
 **/.env
 **/.env.*
-package-lock.json
+**/package-lock.json
+tmp/
+_frontend_import/
+# Preserve the source documents and approved prototype styles.
+AGENTS.md
+docs/0[1-9]-*.md
+docs/10-*.md
+frontend/src/app/globals.css
+frontend/src/app/futuristic.css

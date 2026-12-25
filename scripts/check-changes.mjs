@@ -5,15 +5,15 @@ const titleRule =
   /^(feat|fix|docs|refactor|test|build|ci|chore|perf|style|revert)(\([a-z0-9/_-]+\))?!?: \S.{2,}$/i;
 const sha = /^[a-f\d]{40}$/i;
 const protectedFile =
-  /(?:^|\/)(?:node_modules|\.next|dist|coverage|\.cache|\.turbo|\.vercel|\.nyc_output|build|out)\/|(?:^|\/)\.env(?:$|\.(?!example$))|\.(?:pem|key|pfx|p12|jks|tsbuildinfo|log)(?:$|\.)|(?:^|\/)(?:credentials\.json|secrets\.json|\.npmrc\.local|next-env\.d\.ts)$/i;
+  /(?:^|\/)(?:node_modules|\.next|dist|coverage|playwright-report|test-results|\.cache|\.turbo|\.vercel|\.nyc_output|build|out)\/|(?:^|\/)\.env(?:$|\.(?!example$))|\.(?:pem|key|pfx|p12|jks|tsbuildinfo|log)(?:$|\.)|(?:^|\/)(?:credentials\.json|secrets\.json|\.npmrc\.local|next-env\.d\.ts)$/i;
 const secretPatterns = [
   /-----BEGIN (?:[A-Z0-9]+ )*PRIVATE KEY-----/,
   /\b(?:AKIA|ASIA)[A-Z0-9]{16}\b/,
   /\bgh[pousr]_[A-Za-z0-9]{36,}\b/,
   /\bgithub_pat_[A-Za-z0-9_]{30,}\b/,
   /\b(?:npm_|xox[baprs]-)[A-Za-z0-9-]{24,}\b/,
-  /^[ \t]*(?:JWT_(?:ACCESS|REFRESH)_SECRET|POSTGRES_PASSWORD)[ \t]*=[ \t]*['"]?[^\s'"#$<{][^\s'"#]{7,}/m,
-  /postgres(?:ql)?:\/\/[^\s:@/]+:[^\s<>@/]+@[^\s/]+\//i,
+  /^[ \t]*(?:JWT_(?:(?:ACCESS|REFRESH)_)?SECRET|OAUTH_STATE_SECRET|POSTGRES_PASSWORD)[ \t]*=[ \t]*['"]?(?!GENERATE_[A-Z_]+(?:\s|$))[^\s'"#$<{][^\s'"#]{7,}/m,
+  /postgres(?:ql)?:\/\/[^\s:@/]+:(?!CHANGE_ME@)[^\s<>@/]+@[^\s/]+\//i,
 ];
 
 function git(args) {

@@ -1,21 +1,22 @@
 import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
-import { SiteFooter, SiteHeader } from '@/components/site-shell';
-import '@/styles/globals.css';
+import { DemoApp } from '@/components/layout/demo-app';
+import { LiveLayout } from '@/components/layout/live-layout';
+import { isDemoMode } from '@/lib/app-mode';
+import './globals.css';
+import './futuristic.css';
 
 export const metadata: Metadata = {
-  title: { default: 'BAV-Connect', template: '%s | BAV-Connect' },
-  description: 'Chợ sinh viên Học viện Ngân hàng do ICU Code phát triển.',
+  title: 'BAV Connect — Chợ sinh viên',
+  description:
+    'Kết nối nhu cầu, trao đổi vật phẩm và lan tỏa giá trị trong cộng đồng sinh viên BAV.',
+  ...(isDemoMode ? { robots: { index: false, follow: false } } : {}),
 };
 
-export default function RootLayout({ children }: { children: ReactNode }) {
+export default function Layout({ children }: { children: ReactNode }) {
   return (
-    <html lang="vi">
-      <body className="flex min-h-screen flex-col">
-        <SiteHeader />
-        <main className="flex-1">{children}</main>
-        <SiteFooter />
-      </body>
+    <html lang="vi" data-theme="dark" suppressHydrationWarning>
+      <body>{isDemoMode ? <DemoApp /> : <LiveLayout>{children}</LiveLayout>}</body>
     </html>
   );
 }

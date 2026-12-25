@@ -1,10 +1,5 @@
-import { Page } from '@/components/page';
-import { Profile } from '@/features/auth/profile';
+import { Unavailable } from '@/components/layout/unavailable';
 
-export default function ProfilePage() {
-  return (
-    <Page title="Tài khoản">
-      <Profile />
-    </Page>
-  );
+export default function Page() {
+  return <Unavailable title="Hồ sơ" />;
 }
