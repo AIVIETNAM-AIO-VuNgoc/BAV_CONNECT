@@ -1,59 +1,51 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { loginSchema, registerSchema } from '@/features/auth/schema';
-import { api, apiUrl } from '@/lib/api';
+import { z } from 'zod';
+import { apiUrl, requestApi } from '@/lib/api';
+import { demoPath, demoRoute } from '@/lib/demo-routes';
 
 afterEach(() => vi.unstubAllGlobals());
 
-describe('API client', () => {
-  it('joins URL segments and rejects an invalid API origin', () => {
-    expect(apiUrl('/health', 'https://api.example.org/api/v1/')).toBe(
-      'https://api.example.org/api/v1/health',
+describe('API client v1', () => {
+  it('resolves relative API paths within the configured prefix', () => {
+    expect(apiUrl('/listings?q=sach', 'https://api.example.test/api/v1/')).toBe(
+      'https://api.example.test/api/v1/listings?q=sach',
     );
-    expect(() => apiUrl('/health', 'file:///api/v1')).toThrow();
+    expect(() => apiUrl('/../../private', 'https://api.example.test/api/v1')).toThrow();
+    expect(() => apiUrl('//elsewhere.test')).toThrow();
   });
 
-  it('includes cookies and returns the success payload', async () => {
-    const fetcher = vi
+  it('validates the envelope and omits cookies for public reads', async () => {
+    const fetch = vi.fn().mockResolvedValue(Response.json({ data: ['demo-test'] }));
+    vi.stubGlobal('fetch', fetch);
+    await expect(
+      requestApi('/categories', z.object({ data: z.array(z.string()) })),
+    ).resolves.toEqual({ data: ['demo-test'] });
+    expect(fetch.mock.calls[0][1]).toMatchObject({ credentials: 'omit' });
+  });
+
+  it('preserves error status and rejects legacy success responses', async () => {
+    const fetch = vi
       .fn()
-      .mockResolvedValue(Response.json({ success: true, message: 'OK', data: { id: 'example' } }));
-    vi.stubGlobal('fetch', fetcher);
-    await expect(api('/auth/login', { method: 'POST', body: '{}' })).resolves.toEqual({
-      id: 'example',
+      .mockResolvedValueOnce(
+        Response.json({ error: { code: 'NOT_FOUND', message: 'Không tìm thấy' } }, { status: 404 }),
+      )
+      .mockResolvedValueOnce(Response.json({ success: true, products: [] }));
+    vi.stubGlobal('fetch', fetch);
+    const dto = z.object({ data: z.array(z.string()) });
+    await expect(requestApi('/listings/unknown', dto)).rejects.toMatchObject({
+      status: 404,
+      code: 'NOT_FOUND',
     });
-    expect(fetcher).toHaveBeenCalledWith(
-      expect.stringContaining('/auth/login'),
-      expect.objectContaining({
-        credentials: 'include',
-        headers: expect.any(Headers),
-      }),
-    );
-    expect(fetcher.mock.calls[0][1].headers.get('Content-Type')).toBe('application/json');
-  });
-
-  it('preserves the API failure status for UI handling', async () => {
-    vi.stubGlobal(
-      'fetch',
-      vi
-        .fn()
-        .mockResolvedValue(
-          Response.json(
-            { success: false, message: 'Authentication required', errors: [] },
-            { status: 401 },
-          ),
-        ),
-    );
-    await expect(api('/users/profile')).rejects.toMatchObject({
-      status: 401,
-      message: 'Authentication required',
-    });
+    await expect(requestApi('/listings', dto)).rejects.toMatchObject({ code: 'INVALID_RESPONSE' });
   });
 });
 
-describe('auth form schemas', () => {
-  it('normalizes email and only requires a display name on registration', () => {
-    const input = { email: ' Student@Example.org ', password: 'passphrase', displayName: '' };
-    expect(loginSchema.parse(input).email).toBe('student@example.org');
-    expect(registerSchema.safeParse(input).success).toBe(false);
-    expect(registerSchema.safeParse({ ...input, displayName: 'Sinh viên' }).success).toBe(true);
+describe('demo URLs', () => {
+  it('maps prototype detail hashes and serves distinct register and login paths', () => {
+    expect(demoPath('product/2')).toBe('/marketplace/2');
+    expect(demoRoute('/marketplace/2')).toBe('product/2');
+    expect(demoPath('register')).toBe('/register');
+    expect(demoRoute('/register')).toBe('login');
+    expect(demoPath('constructor')).toBeNull();
   });
 });

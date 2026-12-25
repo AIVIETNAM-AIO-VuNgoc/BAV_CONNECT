@@ -29,3 +29,5 @@ tmp/
 credentials.json
 secrets.json
 .npmrc.local
+playwright-report/
+test-results/

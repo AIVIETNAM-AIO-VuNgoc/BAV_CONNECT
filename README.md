@@ -1,177 +1,64 @@
-# BAV-Connect
+# BAV Connect v1.0
 
-## Tổng quan dự án
+Campus Marketplace & Community Platform dành cho sinh viên Học viện Ngân hàng. Dự án tham gia Dev Champion với giao diện Futuristic 3D Campus Marketplace.
 
-BAV-Connect là chợ đồ dùng học tập và sinh hoạt dành cho cộng đồng sinh viên Học viện Ngân hàng. Repository là nền tảng phát triển Marketplace của đội ICU Code tại DEV Champion.
+Đọc [AGENTS.md](AGENTS.md) trước khi chỉnh sửa. [Trạng thái Project Foundation](docs/FOUNDATION-STATUS.md) ghi rõ API, module và việc còn lại. [OpenAPI](docs/openapi.yaml) mô tả các endpoint đã triển khai.
 
-## Mục tiêu
+## Trình diễn giao diện
 
-- Giúp sinh viên tìm và trao đổi giáo trình, đồng phục, thiết bị và đồ dùng cũ.
-- Cho người đăng theo dõi trạng thái tin và cho quản trị viên kiểm duyệt trước khi công khai.
-- Xây dựng nền tảng có xác thực, phân quyền, migration và kiểm tra tự động cho từng Pull Request.
+Dùng Node.js theo [`.nvmrc`](.nvmrc) và npm 10 trở lên. Chạy từ thư mục gốc.
 
-## Tính năng chính
-
-| Hoạt động                                                                    | Trạng thái                                                              |
-| ---------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
-| Đăng ký, đăng nhập, đăng xuất, xem hồ sơ                                     | Có API và giao diện                                                     |
-| Danh mục, danh sách và chi tiết tin đã duyệt, tìm theo từ khóa, lọc danh mục | Có API và giao diện                                                     |
-| Đăng tin, theo dõi tin của mình                                              | Có API và giao diện                                                     |
-| Danh sách người dùng, duyệt và từ chối tin, lưu audit                        | Có API và giao diện quản trị. Audit được lưu trong cơ sở dữ liệu        |
-| Cập nhật hồ sơ, sửa và xóa tin, bình luận, chat và báo cáo                   | Có schema hoặc route scaffold, theo [bảng API](docs/api-conventions.md) |
-| Quản trị danh mục, khóa người dùng, xử lý báo cáo, thống kê                  | Route scaffold                                                          |
-
-## Vai trò
-
-| Vai trò | Quyền đã triển khai                                                                 |
-| ------- | ----------------------------------------------------------------------------------- |
-| USER    | Xem hồ sơ, tạo tin, theo dõi tin của mình. Mọi người đều xem được tin đã duyệt      |
-| ADMIN   | Quyền của USER, xem danh sách người dùng, xem tin chờ duyệt, duyệt hoặc từ chối tin |
-
-Tài khoản mới luôn có vai trò USER. Backend kiểm tra role và trạng thái tài khoản trên các endpoint cần xác thực.
-
-## Công nghệ
-
-- **Backend** · Node.js 22 LTS, Express 5, TypeScript 5, Prisma ORM 6, PostgreSQL 17, JWT, bcryptjs, Socket.IO 4, Zod 4, Helmet, CORS và Morgan.
-- **Frontend** · Next.js 16 App Router, React 19, Tailwind CSS 4, Fetch API, React Hook Form và Zod.
-- **Phát triển** · npm Workspaces, Docker Compose, ESLint, Prettier, Vitest, Supertest và GitHub Actions. Phiên bản cụ thể trong `package-lock.json`.
-
-## Kiến trúc hệ thống
-
-```mermaid
-flowchart LR
-  Browser["Trình duyệt"] --> Web["Next.js App Router"]
-  Web --> API["Express REST API"]
-  Browser -->|Cookie HttpOnly| API
-  Browser -. Socket.IO .-> API
-  API --> DB["Prisma và PostgreSQL"]
+```sh
+npm ci
+npm run dev:demo
 ```
 
-Next.js tải dữ liệu công khai trên server. Trình duyệt gửi cookie trực tiếp đến API cho các tác vụ cá nhân. [Chi tiết kiến trúc](docs/architecture.md).
+Mở http://localhost:3000. Demo chạy độc lập và có đủ Marketplace, Trao đổi, Chi tiết, Cộng đồng, Ghép nối, Tin nhắn, Đăng nhập/Đăng ký, Bảng điều khiển, Quản trị, Thông báo và Đã lưu. Dùng danh tính giả định. Dữ liệu mô phỏng được lưu trong trình duyệt theo origin. Có thể đặt lại tại **Bảng điều khiển › Hồ sơ**.
 
-## Cấu trúc repository
+Để chạy bản build demo, dùng `npm run build:demo` rồi `npm run start -w frontend`. Triển khai dữ liệu thật dùng `npm run build` với `NEXT_PUBLIC_APP_MODE=live` hoặc để biến này trống. Cờ frontend được chọn lúc build vì Next.js nhúng các biến `NEXT_PUBLIC_*` vào client bundle. Đặt các mode ở origin riêng khi trình diễn và vận hành song song.
 
-```text
-BAV-Connect/
-  .github/workflows/   Backend CI, Frontend CI và PR validation
-  backend/
-    prisma/            Schema, migration và lệnh cấp quyền admin
-    src/               Config, routes, middleware, controller, service, repository và sockets
-    tests/             Unit và integration tests
-  frontend/
-    public/            Logo SVG
-    src/               App Router, UI, feature, hook, API client và styles
-    tests/             Kiểm thử client API và form schema
-  docs/                Kiến trúc, dữ liệu, API và hướng dẫn phát triển
-  scripts/             Kiểm tra tiêu đề PR, tệp thay đổi và dấu hiệu lộ credential
-```
+## Chạy với PostgreSQL và Express
 
-## Cơ sở dữ liệu
-
-Migration tạo 11 entity, khóa ngoại, chỉ mục và các vai trò/danh mục khởi tạo. Mọi danh sách lấy dữ liệu thật từ PostgreSQL. [Thiết kế dữ liệu](docs/database-design.md).
-
-## Yêu cầu môi trường
-
-Node.js 22.13 trở lên trong dòng 22 LTS, npm 10 trở lên, Git và Docker có Compose v2. PostgreSQL 17 chạy riêng cũng dùng được nếu cấu hình đúng URL.
-
-## Cài đặt
-
-Từ thư mục gốc, chạy `npm ci` để cài hai workspace theo lockfile. `npm install` dùng khi thay đổi dependencies. Cả hai lệnh đều sinh Prisma Client qua lifecycle của root.
-
-## Cấu hình môi trường
-
-### Xem giao diện và chạy backend ngay
-
-Sau `npm ci`, chạy `npm run dev:preview` để mở frontend tại `http://localhost:3000` và API health tại `http://localhost:4000/api/v1/health`. Lệnh dùng cấu hình local tự tạo và tắt truy cập cơ sở dữ liệu. Các API dữ liệu trả HTTP 503 để giao diện hiển thị trạng thái chưa có dữ liệu. Chế độ này phục vụ phát triển giao diện và khung API.
-
-### Cấu hình luồng có lưu dữ liệu
-
-Sao chép `.env.example` thành `.env`, `backend/.env.example` thành `backend/.env` và `frontend/.env.example` thành `frontend/.env.local`. Điền mật khẩu PostgreSQL do bạn tự tạo vào tệp root. Điền `DATABASE_URL` vào tệp backend bằng mẫu trong tệp ví dụ, mã hóa phần mật khẩu theo URL. Tạo JWT secret độc lập bằng lệnh sau và ghi vào `JWT_ACCESS_SECRET` ở backend.
+1. Sao chép `.env.example` thành `.env`, `backend/.env.example` thành `backend/.env` và `frontend/.env.example` thành `frontend/.env.local`.
+2. Đặt mật khẩu PostgreSQL local trong `.env`. Điền `DATABASE_URL` trong `backend/.env` theo cùng user, mật khẩu đã URL-encode, database và cổng. Giữ hostname nhất quán giữa URL frontend, `FRONTEND_ORIGIN` và URL mở trong trình duyệt.
+3. Điền `JWT_SECRET` từ giá trị mới tạo bằng lệnh dưới đây. Các biến công khai phía frontend trỏ tới Express trực tiếp.
 
 ```sh
 node -e "console.log(require('node:crypto').randomBytes(32).toString('hex'))"
+docker compose up -d db
+npm run db:migrate
+npm run db:seed
+npm run dev
 ```
 
-Giữ `FRONTEND_URL=http://localhost:3000` và `NEXT_PUBLIC_API_URL=http://localhost:4000/api/v1` khi dùng các cổng mặc định. Mở web bằng hostname `localhost` để origin và cookie khớp. `JWT_REFRESH_SECRET` dành cho luồng refresh sau này và có thể để trống.
+Frontend mặc định tại http://localhost:3000, API tại http://localhost:4000. Kiểm tra `GET /health/live` và `GET /health/ready`. Danh mục hệ thống có dữ liệu từ seed. Bài đăng chỉ xuất hiện khi DB chứa listing `ACTIVE`; database mới chưa có bài đăng.
 
-## Chạy PostgreSQL bằng Docker
+Compose dùng PostgreSQL 16 và volume dành riêng cho v1.0. Nếu cổng 5432 đang được dùng bởi PostgreSQL cũ, đặt `POSTGRES_PORT` và sửa `DATABASE_URL` tương ứng. Schema Prisma cũ nằm trong Git history. Việc chuyển dữ liệu từ schema cũ cần một đợt riêng với backup và ánh xạ được duyệt.
 
-```sh
-docker compose up -d --wait postgres
-docker compose ps
-```
-
-Compose chỉ mở cổng trên loopback và giữ dữ liệu trong named volume. Cấu hình cổng bằng `POSTGRES_PORT` và cập nhật URL backend tương ứng.
-
-## Migration
-
-```sh
-npm run db:deploy
-```
-
-Dùng `npm run db:migrate -- --name <ten_migration>` để tạo migration mới trên môi trường phát triển. Sau khi sửa schema, chạy lại `npm run db:generate` nếu Prisma Client cần cập nhật.
-
-## Chạy Backend
-
-```sh
-npm run dev:backend
-curl http://localhost:4000/api/v1/health
-```
-
-Để cấp quyền quản trị viên local, tạo tài khoản qua trang Đăng ký, sau đó chạy `npm run db:admin -- email-da-dang-ky@example.org` và đăng nhập lại.
-
-## Chạy Frontend
-
-```sh
-npm run dev:frontend
-```
-
-Mở [localhost:3000](http://localhost:3000). Có thể chạy cả hai ứng dụng trong một lệnh bằng `npm run dev`.
-
-## Chạy kiểm thử
-
-```sh
-npm test
-npm run test:integration
-```
-
-`npm test` chạy unit tests của cả hai workspace. Integration tests cần URL riêng với `schema=bav_test` và migration đã chạy. [Cách tạo cơ sở dữ liệu kiểm thử](docs/development-guide.md#kiểm-thử-tích-hợp).
-
-## Build dự án
+## Kiểm tra
 
 ```sh
 npm run lint
 npm run format:check
 npm run typecheck
+npm test
 npm run build
+npm exec -w frontend -- playwright install chromium
+npm run test:e2e
 ```
 
-Khởi động bản build bằng `npm start -w backend` và `npm start -w frontend`. Next.js đọc `NEXT_PUBLIC_API_URL` ở thời điểm build cho mã chạy trên trình duyệt.
+Để kiểm tra tích hợp, trỏ `DATABASE_URL` và `TEST_DATABASE_URL` tới cùng DB thử nghiệm loopback có tên kết thúc bằng `_test`. Dùng `NODE_ENV=test`, chạy `npm run db:migrate`, `npm run db:seed`, rồi `npm run test:integration`. CI chạy migrate → rollback → migrate trên PostgreSQL mới. Rollback thủ công chỉ bật bằng `ALLOW_DB_ROLLBACK=true` trên DB cách ly theo điều kiện trên.
 
-## Git workflow
+## Cấu trúc
 
-Tạo nhánh tính năng từ `develop`, mở Pull Request và đặt tên theo mẫu `feat(api): add post search`. Khi dùng ZIP, giải nén rồi thực hiện trong thư mục `BAV-Connect`. Nếu dùng bản thư mục đã có Git, bắt đầu từ `git add .`. Thay URL ví dụ bằng URL repository GitHub trống của đội.
-
-```sh
-git init -b main
-git add .
-git commit -m "chore: initialize BAV-Connect"
-git remote add origin https://github.com/OWNER/BAV-Connect.git
-git push -u origin main
-git switch -c develop
-git push -u origin develop
+```text
+AGENTS.md
+docs/          Tài liệu v1.0, OpenAPI, trạng thái triển khai
+backend/       Express, Sequelize, migration, seed, test
+frontend/      Next.js, prototype demo và catalog từ API
+.github/       CI và kiểm tra pull request
+scripts/       Kiểm tra tệp thay đổi
+package.json   npm workspaces
+package-lock.json
+docker-compose.yml
 ```
-
-## GitHub Actions CI/CD
-
-Backend CI và Frontend CI chạy trên push và PR vào `main` hoặc `develop`. Workflow PR validation kiểm tra tiêu đề, tệp thay đổi và format. [Thiết lập branch protection và phạm vi CD](docs/development-guide.md#github-actions-và-bảo-vệ-nhánh).
-
-## Đóng góp
-
-Chạy lint, format, typecheck, test và build trước khi mở PR. Đưa thay đổi schema và migration vào cùng PR. Cập nhật tài liệu API nếu thêm hoặc đổi endpoint. Dùng `npm run check:changes -- --all` để rà soát tệp cục bộ.
-
-## Giấy phép
-
-[MIT](LICENSE).
-#   B A V _ C O N N E C T  
- 

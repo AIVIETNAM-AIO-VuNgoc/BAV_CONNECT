@@ -1,10 +1,5 @@
-import { Page } from '@/components/page';
-import { AuthForm } from '@/features/auth/auth-form';
+import { Unavailable } from '@/components/layout/unavailable';
 
-export default function RegisterPage() {
-  return (
-    <Page title="Đăng ký">
-      <AuthForm mode="register" />
-    </Page>
-  );
+export default function Page() {
+  return <Unavailable title="Tạo tài khoản" />;
 }

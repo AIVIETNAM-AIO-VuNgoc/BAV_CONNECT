@@ -1,0 +1,238 @@
+openapi: 3.1.0
+info:
+  title: BAV Connect API
+  version: 1.0.0
+  description: Các endpoint đã triển khai trong Project Foundation. Hợp đồng đầy đủ nằm trong 06-API-SPECIFICATION.md.
+servers:
+  - url: http://localhost:4000
+paths:
+  /health/live:
+    get:
+      operationId: getLiveness
+      responses:
+        '200':
+          $ref: '#/components/responses/Healthy'
+  /health/ready:
+    get:
+      operationId: getReadiness
+      responses:
+        '200':
+          $ref: '#/components/responses/Healthy'
+        '503':
+          description: PostgreSQL chưa sẵn sàng
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [status]
+                properties:
+                  status: { const: unavailable }
+  /api/v1/categories:
+    get:
+      operationId: listCategories
+      responses:
+        '200':
+          description: Cây danh mục hoạt động
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data]
+                properties:
+                  data:
+                    type: array
+                    items: { $ref: '#/components/schemas/Category' }
+        '500': { $ref: '#/components/responses/Error' }
+  /api/v1/listings:
+    get:
+      operationId: listPublicListings
+      parameters:
+        - { name: q, in: query, schema: { type: string, maxLength: 150 } }
+        - { name: categoryId, in: query, schema: { type: string, format: uuid } }
+        - name: type
+          in: query
+          schema: { $ref: '#/components/schemas/ListingType' }
+        - name: condition
+          in: query
+          schema: { $ref: '#/components/schemas/Condition' }
+        - { name: minPrice, in: query, schema: { $ref: '#/components/schemas/Price' } }
+        - { name: maxPrice, in: query, schema: { $ref: '#/components/schemas/Price' } }
+        - name: sort
+          in: query
+          schema: { type: string, enum: [newest, price_asc, price_desc], default: newest }
+        - {
+            name: page,
+            in: query,
+            schema: { type: integer, minimum: 1, maximum: 2147483647, default: 1 },
+          }
+        - {
+            name: limit,
+            in: query,
+            schema: { type: integer, minimum: 1, maximum: 100, default: 20 },
+          }
+      responses:
+        '200':
+          description: Danh sách các bài đăng ACTIVE và thông tin phân trang
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data, meta]
+                properties:
+                  data:
+                    type: array
+                    items: { $ref: '#/components/schemas/Listing' }
+                  meta: { $ref: '#/components/schemas/Page' }
+              example:
+                data: []
+                meta: { page: 1, limit: 20, total: 0, totalPages: 0 }
+        '422': { $ref: '#/components/responses/Error' }
+        '500': { $ref: '#/components/responses/Error' }
+  /api/v1/listings/{id}:
+    get:
+      operationId: getPublicListing
+      description: Project Foundation cung cấp quyền đọc công khai cho bài đăng ACTIVE.
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string, format: uuid } }
+      responses:
+        '200':
+          description: Chi tiết bài đăng
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data]
+                properties:
+                  data: { $ref: '#/components/schemas/Listing' }
+        '404': { $ref: '#/components/responses/Error' }
+        '422': { $ref: '#/components/responses/Error' }
+        '500': { $ref: '#/components/responses/Error' }
+components:
+  responses:
+    Healthy:
+      description: Dịch vụ sẵn sàng cho phép kiểm tra tương ứng
+      content:
+        application/json:
+          schema:
+            type: object
+            required: [status]
+            properties:
+              status: { const: ok }
+    Error:
+      description: Lỗi API v1
+      content:
+        application/json:
+          schema:
+            type: object
+            required: [error]
+            properties:
+              error:
+                type: object
+                required: [code, message, details, requestId]
+                properties:
+                  code: { type: string }
+                  message: { type: string }
+                  requestId: { type: string, format: uuid }
+                  details:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        field: { type: string }
+                        message: { type: string }
+  schemas:
+    Category:
+      type: object
+      required: [id, name, slug, parentId, children]
+      properties:
+        id: { type: string, format: uuid }
+        name: { type: string }
+        slug: { type: string }
+        parentId: { type: [string, 'null'], format: uuid }
+        children:
+          type: array
+          items: { $ref: '#/components/schemas/Category' }
+    Page:
+      type: object
+      required: [page, limit, total, totalPages]
+      properties:
+        page: { type: integer, minimum: 1 }
+        limit: { type: integer, minimum: 1, maximum: 100 }
+        total: { type: integer, minimum: 0 }
+        totalPages: { type: integer, minimum: 0 }
+    ListingType:
+      type: string
+      enum: [SALE, EXCHANGE, GIVEAWAY, WANTED]
+    Condition:
+      type: string
+      enum: [NEW, LIKE_NEW, GOOD, FAIR, POOR]
+    Price:
+      type: integer
+      minimum: 0
+      maximum: 1000000000
+    Listing:
+      type: object
+      required:
+        [
+          id,
+          code,
+          userId,
+          owner,
+          categoryId,
+          type,
+          title,
+          description,
+          price,
+          condition,
+          status,
+          publishedAt,
+          createdAt,
+          updatedAt,
+          images,
+          exchangePreferences,
+        ]
+      properties:
+        id: { type: string, format: uuid }
+        code: { type: string, example: LST-000001 }
+        userId: { type: string, format: uuid }
+        owner:
+          type: object
+          required: [id, displayName, avatarUrl, verified]
+          properties:
+            id: { type: string, format: uuid }
+            displayName: { type: string }
+            avatarUrl: { type: [string, 'null'] }
+            verified: { type: boolean }
+        categoryId: { type: string, format: uuid }
+        type: { $ref: '#/components/schemas/ListingType' }
+        title: { type: string }
+        description: { type: string }
+        price:
+          anyOf:
+            - { $ref: '#/components/schemas/Price' }
+            - { type: 'null' }
+        condition:
+          anyOf:
+            - { $ref: '#/components/schemas/Condition' }
+            - { type: 'null' }
+        status: { const: ACTIVE }
+        publishedAt: { type: [string, 'null'], format: date-time }
+        createdAt: { type: string, format: date-time }
+        updatedAt: { type: string, format: date-time }
+        images:
+          type: array
+          items:
+            type: object
+            required: [id, url, position]
+            properties:
+              id: { type: string, format: uuid }
+              url: { type: string, format: uri }
+              position: { type: integer, minimum: 0, maximum: 5 }
+        exchangePreferences:
+          type: array
+          items:
+            type: object
+            required: [categoryId, keyword]
+            properties:
+              categoryId: { type: [string, 'null'], format: uuid }
+              keyword: { type: [string, 'null'] }
