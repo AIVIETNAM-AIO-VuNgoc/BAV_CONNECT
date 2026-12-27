@@ -1,0 +1,5 @@
+# Frontend V35 — integration notes
+
+Follow repository-root AGENTS.md and docs v1.0 first. This import is a temporary demo bridge, not production architecture. Preserve approved V35 appearance, responsiveness, asset files and behavior while migrating incrementally to native Next.js App Router, typed components, feature modules, service adapters and Zod validation. Avoid a visual redesign or a wholesale destructive rewrite. Never put Express routes, Sequelize models, DB credentials or JWT signing secrets in frontend. Never treat mock RBAC as server authorization. Keep real integration behind a distinct environment/mode and remove mock auth before release. Use the V1 API contract and existing DB migrations unchanged unless a coordinated documented change is explicitly approved.
+
+Before changing a feature, read the matching docs and current runtime section. Run npm run check:prototype, npm run build and npm run typecheck; supplement with appropriate repo lint/tests and browser regression tests. Record whether checks were actually run. See README for safe replacement of the old frontend and known compatibility limitations.

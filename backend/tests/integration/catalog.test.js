@@ -5,28 +5,23 @@ import supertest from 'supertest';
 import { io as connect } from 'socket.io-client';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { createApp } from '../../src/app.js';
-import { createDatabase } from '../../src/config/database.js';
+import {
+  assertDatabaseIdentity,
+  connectTarget,
+  databaseTarget,
+} from '../../src/database/management/target.js';
 import { loadConfig } from '../../src/config/env.js';
 import { createAppLogger } from '../../src/config/logger.js';
 import { defineModels } from '../../src/database/models/index.js';
 import { attachSockets } from '../../src/sockets/index.js';
 
-const testUrl = URL.parse(process.env.TEST_DATABASE_URL ?? '');
-if (
-  !testUrl ||
-  !['localhost', '127.0.0.1', '[::1]'].includes(testUrl.hostname) ||
-  !testUrl.pathname.endsWith('_test')
-) {
-  throw new Error(
-    'Set TEST_DATABASE_URL to an isolated local *_test database with migrations and seeds.',
-  );
-}
+const target = databaseTarget('test');
 const config = loadConfig({
   NODE_ENV: 'test',
-  DATABASE_URL: testUrl.href,
+  TEST_DATABASE_URL: target.url,
   JWT_SECRET: 'b'.repeat(64),
 });
-const database = createDatabase(config);
+const database = connectTarget(target);
 const models = defineModels(database);
 const app = createApp({ config, database, models, logger: createAppLogger(config) });
 const request = supertest(app);
@@ -36,8 +31,10 @@ const activeId = randomUUID();
 const hiddenId = randomUUID();
 const unique = `catalog-${randomUUID()}`;
 const query = (sql, bind = [], transaction) => database.query(sql, { bind, transaction });
+let fixtureCreated = false;
 
 beforeAll(async () => {
+  await assertDatabaseIdentity(database, target);
   await database.transaction(async (transaction) => {
     await query(
       'INSERT INTO categories (id, name, slug) VALUES ($1, $2, $2)',
@@ -62,10 +59,12 @@ beforeAll(async () => {
       transaction,
     );
   });
+  fixtureCreated = true;
 });
 
 afterAll(async () => {
   try {
+    if (!fixtureCreated) return;
     await database.transaction(async (transaction) => {
       await query('DELETE FROM listings WHERE id IN ($1,$2)', [activeId, hiddenId], transaction);
       await query('DELETE FROM user_profiles WHERE user_id=$1', [ownerId], transaction);

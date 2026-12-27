@@ -19,13 +19,11 @@ Mở http://localhost:3000. Demo chạy độc lập và có đủ Marketplace, 
 
 ## Chạy với PostgreSQL và Express
 
-1. Sao chép `.env.example` thành `.env`, `backend/.env.example` thành `backend/.env` và `frontend/.env.example` thành `frontend/.env.local`.
-2. Đặt mật khẩu PostgreSQL local trong `.env`. Điền `DATABASE_URL` trong `backend/.env` theo cùng user, mật khẩu đã URL-encode, database và cổng. Giữ hostname nhất quán giữa URL frontend, `FRONTEND_ORIGIN` và URL mở trong trình duyệt.
-3. Điền `JWT_SECRET` từ giá trị mới tạo bằng lệnh dưới đây. Các biến công khai phía frontend trỏ tới Express trực tiếp.
+Trong `backend/.env`, dùng `DATABASE_URL` cho `bav_connect` và `TEST_DATABASE_URL` cho `bav_connect_test` trên PostgreSQL local. Giữ thông tin kết nối hiện có và điền các biến còn thiếu theo `backend/.env.example`. Có thể dùng `frontend/.env.example` làm mẫu cấu hình frontend.
 
-```sh
-node -e "console.log(require('node:crypto').randomBytes(32).toString('hex'))"
-docker compose up -d db
+```powershell
+$env:NODE_ENV = 'development'
+npm run db:check
 npm run db:migrate
 npm run db:seed
 npm run dev
@@ -33,7 +31,7 @@ npm run dev
 
 Frontend mặc định tại http://localhost:3000, API tại http://localhost:4000. Kiểm tra `GET /health/live` và `GET /health/ready`. Danh mục hệ thống có dữ liệu từ seed. Bài đăng chỉ xuất hiện khi DB chứa listing `ACTIVE`; database mới chưa có bài đăng.
 
-Compose dùng PostgreSQL 16 và volume dành riêng cho v1.0. Nếu cổng 5432 đang được dùng bởi PostgreSQL cũ, đặt `POSTGRES_PORT` và sửa `DATABASE_URL` tương ứng. Schema Prisma cũ nằm trong Git history. Việc chuyển dữ liệu từ schema cũ cần một đợt riêng với backup và ánh xạ được duyệt.
+Xem [hướng dẫn vận hành database](docs/DATABASE-OPERATIONS.md) để kiểm thử rollback, nạp demo và tạo tài khoản quản trị.
 
 ## Kiểm tra
 
@@ -47,7 +45,7 @@ npm exec -w frontend -- playwright install chromium
 npm run test:e2e
 ```
 
-Để kiểm tra tích hợp, trỏ `DATABASE_URL` và `TEST_DATABASE_URL` tới cùng DB thử nghiệm loopback có tên kết thúc bằng `_test`. Dùng `NODE_ENV=test`, chạy `npm run db:migrate`, `npm run db:seed`, rồi `npm run test:integration`. CI chạy migrate → rollback → migrate trên PostgreSQL mới. Rollback thủ công chỉ bật bằng `ALLOW_DB_ROLLBACK=true` trên DB cách ly theo điều kiện trên.
+Chạy kiểm thử tích hợp trên `bav_connect_test` theo [quy trình test database](docs/DATABASE-OPERATIONS.md#kiểm-thử-postgresql).
 
 ## Cấu trúc
 
@@ -56,9 +54,7 @@ AGENTS.md
 docs/          Tài liệu v1.0, OpenAPI, trạng thái triển khai
 backend/       Express, Sequelize, migration, seed, test
 frontend/      Next.js, prototype demo và catalog từ API
-.github/       CI và kiểm tra pull request
 scripts/       Kiểm tra tệp thay đổi
 package.json   npm workspaces
 package-lock.json
-docker-compose.yml
 ```

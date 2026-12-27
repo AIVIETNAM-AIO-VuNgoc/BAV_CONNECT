@@ -14,13 +14,13 @@ Nguồn chuẩn nghiệp vụ và API là bộ tài liệu v1.0. [OpenAPI](opena
 | Smart Matching và Green Impact           | Chờ BAV-18/19                                                    | Demo dùng điểm và số liệu mô phỏng                                                                                                                               |
 | Admin, báo cáo và kiểm duyệt             | Chờ BAV-14/15                                                    | Dashboard và quyền demo chỉ hiển thị trong chế độ demo                                                                                                           |
 | Favorites                                | Chờ BAV-06/07 và BAV-16/17                                       | Demo lưu trên trình duyệt                                                                                                                                        |
-| Seed demo backend, tạo admin, triển khai | Chờ BAV-03/21/22                                                 | Dữ liệu demo hiện nằm ở frontend. Seed hệ thống chỉ tạo roles, permissions và danh mục                                                                           |
+| Seed demo backend, tạo admin, triển khai | Có demo seed cách ly và lệnh tạo ADMIN                           | Database chuẩn bị cho BAV-03. Staging và kịch bản trình diễn thuộc BAV-21/22                                                                                     |
 
 ## Database
 
 - Sáu migration tạo 37 bảng theo DDL của 04, theo thứ tự Identity → Marketplace → Offers/Transactions → Community → Messaging → Moderation. UUID và business code được PostgreSQL tạo.
-- Sequelize cung cấp các model phục vụ catalog và kiểm tra phiên. Model, repository và transaction nghiệp vụ còn lại được bổ sung theo từng module.
-- Seed sử dụng danh mục hệ thống tiếng Việt. Không có tài khoản, bài đăng hoặc mật khẩu mặc định.
+- Sequelize ánh xạ đủ 37 model và các quan hệ cơ sở dữ liệu. Repository và transaction nghiệp vụ bổ sung theo từng module.
+- Seed hệ thống và demo có lệnh riêng. Xem [hướng dẫn vận hành database](DATABASE-OPERATIONS.md) để kiểm tra schema, nạp seed và tạo ADMIN.
 - Schema Prisma từ hai commit cũ có bảng, enum, cookie và response envelope khác v1.0. Dùng một database v1 mới. Cần thiết kế chuyển dữ liệu riêng nếu dữ liệu cũ phải được giữ trong hệ thống mới.
 
 ## Phạm vi và quyết định hội nhập

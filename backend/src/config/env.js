@@ -1,7 +1,5 @@
-import { config as configureDotenv } from 'dotenv';
+import './dotenv.cjs';
 import { z } from 'zod';
-
-configureDotenv({ quiet: true });
 
 const flag = z.enum(['true', 'false']).transform((value) => value === 'true');
 const httpUrl = z.url({ protocol: /^https?$/ });
@@ -37,9 +35,19 @@ const schema = z
   });
 
 export function loadConfig(input = process.env) {
-  const result = schema.safeParse(input);
+  const environment = input.NODE_ENV ?? 'development';
+  const selectedUrl = environment === 'test' ? input.TEST_DATABASE_URL : input.DATABASE_URL;
+  const result = schema.safeParse({ ...input, DATABASE_URL: selectedUrl });
   if (!result.success) {
-    const fields = [...new Set(result.error.issues.map((issue) => issue.path.join('.')))];
+    const fields = [
+      ...new Set(
+        result.error.issues.map((issue) =>
+          issue.path[0] === 'DATABASE_URL' && environment === 'test'
+            ? 'TEST_DATABASE_URL'
+            : issue.path.join('.'),
+        ),
+      ),
+    ];
     throw new Error(`Cấu hình môi trường không hợp lệ: ${fields.join(', ')}`);
   }
   return result.data;
