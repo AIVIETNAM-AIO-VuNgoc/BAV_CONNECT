@@ -8,7 +8,7 @@ import { listingQuery } from '../../src/modules/listings/listing.validation.js';
 
 const config = loadConfig({
   NODE_ENV: 'test',
-  DATABASE_URL: 'postgresql://localhost/bav_connect_test',
+  TEST_DATABASE_URL: 'postgresql://localhost/bav_connect_test',
   JWT_SECRET: 'a'.repeat(64),
 });
 const logger = { info: vi.fn() };
@@ -54,7 +54,7 @@ describe('API foundation', () => {
     expect(() =>
       loadConfig({
         NODE_ENV: 'production',
-        DATABASE_URL: config.DATABASE_URL,
+        DATABASE_URL: 'postgresql://localhost/bav_connect',
         JWT_SECRET: config.JWT_SECRET,
         FRONTEND_ORIGIN: 'https://app.example.test',
         API_PUBLIC_URL: 'https://api.example.test',

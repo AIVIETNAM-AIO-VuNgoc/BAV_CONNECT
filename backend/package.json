@@ -7,14 +7,19 @@
     "dev": "node --watch src/server.js",
     "start": "node src/server.js",
     "build": "node --check src/server.js",
-    "lint": "eslint src tests scripts .sequelizerc",
+    "lint": "eslint src tests scripts .sequelizerc .sequelizerc.cjs",
     "test": "vitest run tests/unit",
     "test:integration": "vitest run tests/integration",
-    "db:migrate": "sequelize-cli db:migrate",
-    "db:migrate:undo": "node scripts/undo-test-migrations.js",
-    "db:seed": "sequelize-cli db:seed:all"
+    "db:migrate": "node scripts/database.js migrate",
+    "db:migrate:undo": "node scripts/database.js undo",
+    "db:seed": "node scripts/database.js seed",
+    "db:migrate:status": "node scripts/database.js status",
+    "db:seed:demo": "node scripts/database.js demo",
+    "db:check": "node scripts/database.js check",
+    "admin:create": "node scripts/create-admin.js"
   },
   "dependencies": {
+    "bcryptjs": "3.0.3",
     "cors": "2.8.6",
     "dotenv": "17.4.2",
     "express": "5.3.0",

@@ -7,13 +7,15 @@ const categories = [
   ['Thể thao', 'the-thao'],
   ['Khác', 'khac'],
 ];
-const community = [
+const communityCategories = [
   ['Học tập', 'hoc-tap'],
   ['Dự án', 'du-an'],
   ['Tìm đồ thất lạc', 'do-that-lac'],
 ];
 
 module.exports = {
+  categories,
+  communityCategories,
   async up({ sequelize }) {
     await sequelize.transaction(async (transaction) => {
       const roles = Object.keys(grants);
@@ -37,7 +39,7 @@ module.exports = {
       }
       for (const [table, entries] of [
         ['categories', categories],
-        ['community_categories', community],
+        ['community_categories', communityCategories],
       ]) {
         await sequelize.query(
           `INSERT INTO ${table} (name, slug) SELECT * FROM unnest($1::text[], $2::text[])
