@@ -1,0 +1,14 @@
+{
+  "checks": {
+    "open-1": true,
+    "close-1": true,
+    "open-2": true,
+    "close-2": true,
+    "open-3": true,
+    "close-3": true,
+    "open-4": true,
+    "close-4": true,
+    "focus": true
+  },
+  "errors": []
+}

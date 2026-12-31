@@ -1,0 +1,370 @@
+[
+  {
+    "w": 1440,
+    "key": "step-00",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 1440,
+    "key": "step-01",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 1440,
+    "key": "step-02",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 1440,
+    "key": "step-03",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 1440,
+    "key": "step-04",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 1440,
+    "key": "step-05",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 1440,
+    "key": "step-06",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 1440,
+    "key": "step-07",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 1440,
+    "key": "step-08",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 1440,
+    "key": "step-09",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 1440,
+    "key": "step-10",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 1440,
+    "key": "step-11",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 1440,
+    "key": "step-12",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 1440,
+    "key": "step-13",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 1440,
+    "key": "step-14",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 1440,
+    "key": "power",
+    "geometry": true,
+    "label": true,
+    "mae": 0.3843,
+    "changedPercent": 0.1277
+  },
+  {
+    "w": 1440,
+    "key": "unlock",
+    "geometry": true,
+    "label": true,
+    "mae": 0.1574,
+    "changedPercent": 0.0812
+  },
+  {
+    "w": 1440,
+    "key": "launch",
+    "geometry": true,
+    "label": true,
+    "mae": 0.0999,
+    "changedPercent": 0.0838
+  },
+  {
+    "w": 1440,
+    "key": "depart",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 1440,
+    "key": "signal",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 1440,
+    "key": "approach",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 1440,
+    "key": "arrival",
+    "geometry": true,
+    "label": true,
+    "mae": 0.2861,
+    "changedPercent": 0.1076
+  },
+  {
+    "w": 1440,
+    "key": "zoom",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 390,
+    "key": "step-00",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 390,
+    "key": "step-01",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 390,
+    "key": "step-02",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 390,
+    "key": "step-03",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 390,
+    "key": "step-04",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 390,
+    "key": "step-05",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 390,
+    "key": "step-06",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 390,
+    "key": "step-07",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 390,
+    "key": "step-08",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 390,
+    "key": "step-09",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 390,
+    "key": "step-10",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 390,
+    "key": "step-11",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 390,
+    "key": "step-12",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 390,
+    "key": "step-13",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 390,
+    "key": "step-14",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 390,
+    "key": "power",
+    "geometry": true,
+    "label": true,
+    "mae": 0.9768,
+    "changedPercent": 0.137
+  },
+  {
+    "w": 390,
+    "key": "unlock",
+    "geometry": true,
+    "label": true,
+    "mae": 0.6742,
+    "changedPercent": 0.3968
+  },
+  {
+    "w": 390,
+    "key": "launch",
+    "geometry": true,
+    "label": true,
+    "mae": 0.3573,
+    "changedPercent": 0.1401
+  },
+  {
+    "w": 390,
+    "key": "depart",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 390,
+    "key": "signal",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 390,
+    "key": "approach",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  },
+  {
+    "w": 390,
+    "key": "arrival",
+    "geometry": true,
+    "label": true,
+    "mae": 0.4223,
+    "changedPercent": 0.267
+  },
+  {
+    "w": 390,
+    "key": "zoom",
+    "geometry": true,
+    "label": true,
+    "mae": 0,
+    "changedPercent": 0
+  }
+]

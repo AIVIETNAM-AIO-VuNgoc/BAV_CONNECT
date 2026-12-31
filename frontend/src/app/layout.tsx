@@ -1,29 +1,38 @@
-import type { Metadata } from 'next';
-import type { ReactNode } from 'react';
-import { DemoApp } from '@/components/layout/demo-app';
-import { LiveLayout } from '@/components/layout/live-layout';
-import { isDemoMode } from '@/lib/app-mode';
-import './globals.css';
-import './futuristic.css';
+import type { Metadata, Viewport } from "next";
+import "./globals.css";
+import "./native.css";
+import { ThemeProvider } from "@/providers/theme-provider";
+import { CampusSky } from "@/components/campus-sky";
+import { LegacyLinks } from "@/components/legacy-links";
 
 export const metadata: Metadata = {
-  title: 'BAV Connect — Chợ sinh viên',
-  description:
-    'Kết nối nhu cầu, trao đổi vật phẩm và lan tỏa giá trị trong cộng đồng sinh viên BAV.',
-  icons: {
-    icon: [
-      { url: '/favicon.ico?v=1', sizes: 'any' },
-      { url: '/favicon.ico?v=1', type: 'image/x-icon' },
-    ],
-    shortcut: '/favicon.ico?v=1',
-  },
-  ...(isDemoMode ? { robots: { index: false, follow: false } } : {}),
+  title: "BAV Connect · Soft Campus",
+  description: "BAV Connect — Modern UI and 3D Pixel Campus Marketplace",
+  icons: { icon: "/favicon.ico?v=48", apple: "/assets/logo.png?v=48" },
 };
 
-export default function Layout({ children }: { children: ReactNode }) {
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+  interactiveWidget: "resizes-content",
+};
+
+const themeScript = `try{var t=localStorage.getItem('bav-ui-theme')||'SYSTEM';document.body.classList.toggle('light',t==='LIGHT'||t==='SYSTEM'&&!matchMedia('(prefers-color-scheme: dark)').matches)}catch{document.body.classList.toggle('light',!matchMedia('(prefers-color-scheme: dark)').matches)}`;
+
+export default function RootLayout({
+  children,
+}: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="vi" data-theme="dark" suppressHydrationWarning>
-      <body>{isDemoMode ? <DemoApp /> : <LiveLayout>{children}</LiveLayout>}</body>
+    <html lang="vi">
+      <body suppressHydrationWarning>
+        <script>{themeScript}</script>
+        <ThemeProvider>
+          <CampusSky />
+          <LegacyLinks />
+          {children}
+        </ThemeProvider>
+      </body>
     </html>
   );
 }

@@ -1,5 +1,0 @@
-/* Tailwind v4 for new React features. Do not add Preflight until the V35 CSS is migrated:
-   its global reset would alter the approved interface. */
-@layer theme, utilities;
-@import "tailwindcss/theme.css" layer(theme);
-@import "tailwindcss/utilities.css" layer(utilities);

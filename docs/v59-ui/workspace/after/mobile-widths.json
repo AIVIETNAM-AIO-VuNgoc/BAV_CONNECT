@@ -1,0 +1,80 @@
+{
+  "results": [
+    {
+      "width": 276,
+      "height": 338,
+      "visible": true,
+      "x": 32,
+      "y": 181,
+      "scroll": true,
+      "withinBounds": true,
+      "links": 7,
+      "destination": "/matching",
+      "viewport": [
+        320,
+        568
+      ]
+    },
+    {
+      "width": 300,
+      "height": 362,
+      "visible": true,
+      "x": 46.6875,
+      "y": 181,
+      "scroll": false,
+      "withinBounds": true,
+      "links": 7,
+      "destination": "/matching",
+      "viewport": [
+        360,
+        800
+      ]
+    },
+    {
+      "width": 300,
+      "height": 362,
+      "visible": true,
+      "x": 75.578125,
+      "y": 181,
+      "scroll": false,
+      "withinBounds": true,
+      "links": 7,
+      "destination": "/matching",
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "width": 300,
+      "height": 362,
+      "visible": true,
+      "x": 98.6875,
+      "y": 181,
+      "scroll": false,
+      "withinBounds": true,
+      "links": 7,
+      "destination": "/matching",
+      "viewport": [
+        414,
+        896
+      ]
+    },
+    {
+      "width": 300,
+      "height": 362,
+      "visible": true,
+      "x": 448,
+      "y": 181,
+      "scroll": false,
+      "withinBounds": true,
+      "links": 7,
+      "destination": "/matching",
+      "viewport": [
+        768,
+        1024
+      ]
+    }
+  ],
+  "errors": []
+}

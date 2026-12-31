@@ -1,0 +1,26 @@
+{
+  "checks": {
+    "dark-ready": true,
+    "dark-names": [
+      "campus-day-fade-in",
+      "campus-day-hold",
+      "celestial-rise",
+      "celestial-set"
+    ],
+    "dark-class": true,
+    "dark-sampled": 4,
+    "dark-applied": true,
+    "persist": true,
+    "light-ready": true,
+    "light-names": [
+      "campus-day-fade-in",
+      "campus-day-hold",
+      "celestial-rise",
+      "celestial-set"
+    ],
+    "light-class": true,
+    "light-sampled": 4,
+    "light-applied": true
+  },
+  "errors": []
+}

@@ -1,0 +1,195 @@
+{
+  "w": 1440,
+  "h": 900,
+  "statuses": [
+    200,
+    200
+  ],
+  "frames": {
+    "power": {
+      "label": "Màn hình khóa",
+      "prompt": "",
+      "viewport": [
+        0,
+        87.38,
+        1440,
+        700.63
+      ],
+      "overflow": 0,
+      "broken": [],
+      "nodes": [
+        [
+          "0",
+          "lock",
+          581.2,
+          200.9,
+          277.61,
+          473.57
+        ]
+      ]
+    },
+    "unlock": {
+      "label": "Màn hình chính",
+      "prompt": "",
+      "viewport": [
+        0,
+        87.38,
+        1440,
+        700.63
+      ],
+      "overflow": 0,
+      "broken": [],
+      "nodes": [
+        [
+          "0",
+          "apps",
+          559.83,
+          164.45,
+          320.35,
+          546.48
+        ]
+      ]
+    },
+    "launch": {
+      "label": "Đang mở ứng dụng…",
+      "prompt": "",
+      "viewport": [
+        0,
+        87.38,
+        1440,
+        700.63
+      ],
+      "overflow": 0,
+      "broken": [],
+      "nodes": [
+        [
+          "0",
+          "apps",
+          552.74,
+          152.35,
+          334.53,
+          570.66
+        ]
+      ]
+    },
+    "depart": {
+      "label": "Đang truyền tín hiệu Wi-Fi…",
+      "prompt": "Theo tín hiệu đến Thành viên 01",
+      "viewport": [
+        0,
+        87.38,
+        1440,
+        700.63
+      ],
+      "overflow": 0,
+      "broken": [],
+      "nodes": [
+        [
+          "0",
+          "detail",
+          597.84,
+          229.29,
+          244.32,
+          416.79
+        ]
+      ]
+    },
+    "signal": {
+      "label": "Đang truyền tín hiệu Wi-Fi…",
+      "prompt": "Theo tín hiệu đến Thành viên 01",
+      "viewport": [
+        0,
+        87.38,
+        1440,
+        700.63
+      ],
+      "overflow": 0,
+      "broken": [],
+      "nodes": [
+        [
+          "0",
+          "hello",
+          436.5,
+          -62.38,
+          211.19,
+          359.11
+        ],
+        [
+          "1",
+          "off",
+          786.29,
+          681.41,
+          384.71,
+          255.63
+        ]
+      ]
+    },
+    "approach": {
+      "label": "Đang truyền tín hiệu Wi-Fi…",
+      "prompt": "Theo tín hiệu đến Thành viên 01",
+      "viewport": [
+        0,
+        87.38,
+        1440,
+        700.63
+      ],
+      "overflow": 0,
+      "broken": [],
+      "nodes": [
+        [
+          "1",
+          "off",
+          515.69,
+          352.46,
+          372.53,
+          243.63
+        ]
+      ]
+    },
+    "arrival": {
+      "label": "Đang truyền tín hiệu Wi-Fi…",
+      "prompt": "Theo tín hiệu đến Thành viên 01",
+      "viewport": [
+        0,
+        87.38,
+        1440,
+        700.63
+      ],
+      "overflow": 0,
+      "broken": [],
+      "nodes": [
+        [
+          "1",
+          "hello",
+          479.52,
+          280.35,
+          480.97,
+          314.67
+        ]
+      ]
+    },
+    "zoom": {
+      "label": "Đang mở hồ sơ…",
+      "prompt": "",
+      "viewport": [
+        0,
+        87.38,
+        1440,
+        700.63
+      ],
+      "overflow": 0,
+      "broken": [],
+      "nodes": [
+        [
+          "1",
+          "detail",
+          331.54,
+          183.54,
+          776.91,
+          508.28
+        ]
+      ]
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,341 @@
+{
+  "w": 1440,
+  "h": 900,
+  "statuses": [
+    200,
+    200
+  ],
+  "frames": {
+    "step-00": {
+      "label": "0% · Bắt đầu",
+      "prompt": "Cuộn hoặc vuốt lên để bật điện thoại",
+      "viewport": [
+        0,
+        87.38,
+        1440,
+        700.63
+      ],
+      "overflow": 0,
+      "broken": [],
+      "nodes": [
+        [
+          "0",
+          "off",
+          582.41,
+          202.98,
+          275.18,
+          469.42
+        ]
+      ]
+    },
+    "step-01": {
+      "label": "7% · Màn hình khóa",
+      "prompt": "Cuộn lần nữa hoặc vuốt lên để mở khóa",
+      "viewport": [
+        0,
+        87.38,
+        1440,
+        700.63
+      ],
+      "overflow": 0,
+      "broken": [],
+      "nodes": [
+        [
+          "0",
+          "lock",
+          559.82,
+          164.44,
+          320.35,
+          546.49
+        ]
+      ]
+    },
+    "step-02": {
+      "label": "14% · Màn hình chính",
+      "prompt": "Cuộn tiếp hoặc chạm vào BAV Connect",
+      "viewport": [
+        0,
+        87.38,
+        1440,
+        700.63
+      ],
+      "overflow": 0,
+      "broken": [],
+      "nodes": [
+        [
+          "0",
+          "apps",
+          559.82,
+          164.44,
+          320.35,
+          546.49
+        ]
+      ]
+    },
+    "step-03": {
+      "label": "21% · BAV Connect",
+      "prompt": "Cuộn tiếp để gửi tín hiệu đến thành viên đầu tiên",
+      "viewport": [
+        0,
+        87.38,
+        1440,
+        700.63
+      ],
+      "overflow": 0,
+      "broken": [],
+      "nodes": [
+        [
+          "0",
+          "detail",
+          533.13,
+          118.9,
+          373.75,
+          637.57
+        ]
+      ]
+    },
+    "step-04": {
+      "label": "29% · Đã kết nối 1/5",
+      "prompt": "Cuộn tiếp để khám phá thông tin thành viên",
+      "viewport": [
+        0,
+        87.38,
+        1440,
+        700.63
+      ],
+      "overflow": 0,
+      "broken": [],
+      "nodes": [
+        [
+          "1",
+          "hello",
+          395.5,
+          225.39,
+          649,
+          424.6
+        ]
+      ]
+    },
+    "step-05": {
+      "label": "36% · Thành viên 01",
+      "prompt": "Cuộn tiếp để gửi tín hiệu đến thành viên tiếp theo",
+      "viewport": [
+        0,
+        87.38,
+        1440,
+        700.63
+      ],
+      "overflow": 0,
+      "broken": [],
+      "nodes": [
+        [
+          "1",
+          "detail",
+          292.25,
+          157.84,
+          855.5,
+          559.7
+        ]
+      ]
+    },
+    "step-06": {
+      "label": "43% · Đã kết nối 2/5",
+      "prompt": "Cuộn tiếp để khám phá thông tin thành viên",
+      "viewport": [
+        0,
+        87.38,
+        1440,
+        700.63
+      ],
+      "overflow": 0,
+      "broken": [],
+      "nodes": [
+        [
+          "2",
+          "hello",
+          395.5,
+          211.64,
+          649,
+          452.1
+        ]
+      ]
+    },
+    "step-07": {
+      "label": "50% · Thành viên 02",
+      "prompt": "Cuộn tiếp để gửi tín hiệu đến thành viên tiếp theo",
+      "viewport": [
+        0,
+        87.38,
+        1440,
+        700.63
+      ],
+      "overflow": 0,
+      "broken": [],
+      "nodes": [
+        [
+          "2",
+          "detail",
+          292.25,
+          139.71,
+          855.5,
+          595.95
+        ]
+      ]
+    },
+    "step-08": {
+      "label": "57% · Đã kết nối 3/5",
+      "prompt": "Cuộn tiếp để khám phá thông tin thành viên",
+      "viewport": [
+        0,
+        87.38,
+        1440,
+        700.63
+      ],
+      "overflow": 0,
+      "broken": [],
+      "nodes": [
+        [
+          "3",
+          "hello",
+          417.5,
+          209.99,
+          605,
+          455.4
+        ]
+      ]
+    },
+    "step-09": {
+      "label": "64% · Thành viên 03",
+      "prompt": "Cuộn tiếp để gửi tín hiệu đến thành viên tiếp theo",
+      "viewport": [
+        0,
+        87.38,
+        1440,
+        700.63
+      ],
+      "overflow": 0,
+      "broken": [],
+      "nodes": [
+        [
+          "3",
+          "detail",
+          321.25,
+          137.54,
+          797.5,
+          600.3
+        ]
+      ]
+    },
+    "step-10": {
+      "label": "71% · Đã kết nối 4/5",
+      "prompt": "Cuộn tiếp để khám phá thông tin thành viên",
+      "viewport": [
+        0,
+        87.38,
+        1440,
+        700.63
+      ],
+      "overflow": 0,
+      "broken": [],
+      "nodes": [
+        [
+          "4",
+          "hello",
+          582.41,
+          202.98,
+          275.18,
+          469.42
+        ]
+      ]
+    },
+    "step-11": {
+      "label": "79% · Thành viên 04",
+      "prompt": "Cuộn tiếp để gửi tín hiệu đến thành viên tiếp theo",
+      "viewport": [
+        0,
+        87.38,
+        1440,
+        700.63
+      ],
+      "overflow": 0,
+      "broken": [],
+      "nodes": [
+        [
+          "4",
+          "detail",
+          533.13,
+          118.9,
+          373.75,
+          637.57
+        ]
+      ]
+    },
+    "step-12": {
+      "label": "86% · Đã kết nối 5/5",
+      "prompt": "Cuộn tiếp để khám phá thông tin thành viên",
+      "viewport": [
+        0,
+        87.38,
+        1440,
+        700.63
+      ],
+      "overflow": 0,
+      "broken": [],
+      "nodes": [
+        [
+          "5",
+          "hello",
+          395.5,
+          225.39,
+          649,
+          424.6
+        ]
+      ]
+    },
+    "step-13": {
+      "label": "93% · Thành viên 05",
+      "prompt": "Cuộn tiếp để kết nối cùng BAV Connect",
+      "viewport": [
+        0,
+        87.38,
+        1440,
+        700.63
+      ],
+      "overflow": 0,
+      "broken": [],
+      "nodes": [
+        [
+          "5",
+          "detail",
+          292.25,
+          157.84,
+          855.5,
+          559.7
+        ]
+      ]
+    },
+    "step-14": {
+      "label": "100% · Cùng kết nối",
+      "prompt": "Bắt đầu hành trình của bạn tại BAV Connect",
+      "viewport": [
+        0,
+        87.38,
+        1440,
+        700.63
+      ],
+      "overflow": 0,
+      "broken": [],
+      "nodes": [
+        [
+          "6",
+          null,
+          357.74,
+          146.93,
+          724.52,
+          581.52
+        ]
+      ]
+    }
+  },
+  "errors": []
+}

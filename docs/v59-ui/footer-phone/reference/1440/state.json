@@ -1,0 +1,308 @@
+{
+  "width": 1440,
+  "height": 900,
+  "statuses": [
+    200
+  ],
+  "errors": [],
+  "checks": {
+    "innerScroll": 110,
+    "outerScrollDelta": 0,
+    "preview": true,
+    "avatarClosed": true,
+    "questions": 4,
+    "expanded": true,
+    "escaped": true,
+    "focusReturned": true
+  },
+  "boxes": {
+    ".profile-phone": [
+      0,
+      0,
+      324,
+      788
+    ],
+    ".own-phone-screen": [
+      8,
+      8,
+      308,
+      774
+    ],
+    ".own-phone-scroll": [
+      11,
+      53,
+      302,
+      703
+    ],
+    ".phone-island": [
+      112.5,
+      25,
+      99,
+      26
+    ],
+    ".social-cover": [
+      30,
+      67,
+      264,
+      84
+    ],
+    ".own-phone-avatar": [
+      124,
+      116,
+      76,
+      76
+    ],
+    ".own-phone-identity h2": [
+      131.5,
+      204,
+      61,
+      27.5
+    ],
+    ".own-phone-faculty": [
+      107.8,
+      239.5,
+      108.5,
+      18.2
+    ],
+    ".profile-bio-short": [
+      49.4,
+      265.7,
+      225.3,
+      21
+    ],
+    ".social-profile-stats": [
+      30,
+      302.7,
+      264,
+      65.9
+    ],
+    ".phone-actions": [
+      30,
+      384.6,
+      264,
+      263
+    ],
+    ".phone-task": [
+      30,
+      384.6,
+      264,
+      48
+    ],
+    ".phone-task:last-child": [
+      30,
+      602.6,
+      264,
+      45
+    ],
+    ".phone-fields": [
+      30,
+      663.6,
+      264,
+      190
+    ],
+    ".phone-fields>div:last-child": [
+      30,
+      815.8,
+      264,
+      36.8
+    ],
+    ".phone-home-indicator": [
+      112,
+      760,
+      100,
+      4
+    ],
+    ".footer": [
+      0,
+      0,
+      1425,
+      309.5
+    ],
+    ".footer-grid": [
+      72.5,
+      43,
+      1280,
+      173.5
+    ],
+    ".footer-brand": [
+      104.5,
+      43,
+      394,
+      38
+    ],
+    ".footer p": [
+      104.5,
+      96,
+      285,
+      71.4
+    ],
+    ".footer-demo": [
+      104.5,
+      185.4,
+      394,
+      18
+    ],
+    ".footer-grid>div:last-child": [
+      1098.9,
+      43,
+      221.6,
+      173.5
+    ],
+    ".footer-bottom": [
+      72.5,
+      250.5,
+      1280,
+      37
+    ]
+  },
+  "links": [
+    [
+      "Marketplace",
+      [
+        534.5,
+        84.5,
+        76.1,
+        33
+      ],
+      "400",
+      "21px",
+      "none"
+    ],
+    [
+      "Trao đổi",
+      [
+        534.5,
+        117.5,
+        50,
+        33
+      ],
+      "400",
+      "21px",
+      "none"
+    ],
+    [
+      "Cộng đồng",
+      [
+        534.5,
+        150.5,
+        69.5,
+        33
+      ],
+      "400",
+      "21px",
+      "none"
+    ],
+    [
+      "Smart Matching",
+      [
+        534.5,
+        183.5,
+        98.5,
+        33
+      ],
+      "400",
+      "21px",
+      "none"
+    ],
+    [
+      "Hồ sơ của tôi",
+      [
+        816.7,
+        84.5,
+        81.8,
+        33
+      ],
+      "400",
+      "21px",
+      "none"
+    ],
+    [
+      "Tin nhắn",
+      [
+        816.7,
+        117.5,
+        53.4,
+        33
+      ],
+      "400",
+      "21px",
+      "none"
+    ],
+    [
+      "Vật phẩm đã lưu",
+      [
+        816.7,
+        150.5,
+        102.3,
+        33
+      ],
+      "400",
+      "21px",
+      "none"
+    ],
+    [
+      "Giao dịch của tôi",
+      [
+        816.7,
+        183.5,
+        103.7,
+        33
+      ],
+      "400",
+      "21px",
+      "none"
+    ],
+    [
+      "Hướng dẫn giao dịch",
+      [
+        1098.9,
+        84.5,
+        130.5,
+        33
+      ],
+      "400",
+      "21px",
+      "none"
+    ],
+    [
+      "Điều khoản & chính sách",
+      [
+        1098.9,
+        117.5,
+        154.2,
+        33
+      ],
+      "400",
+      "21px",
+      "none"
+    ],
+    [
+      "Về BAV Connect",
+      [
+        1098.9,
+        150.5,
+        99.7,
+        33
+      ],
+      "400",
+      "21px",
+      "none"
+    ],
+    [
+      "Quản trị demo",
+      [
+        1098.9,
+        183.5,
+        90,
+        33
+      ],
+      "400",
+      "21px",
+      "none"
+    ]
+  ],
+  "scrollRange": 110,
+  "avatar": "assets/avatars/pixel-1.png",
+  "overflow": 0,
+  "broken": []
+}

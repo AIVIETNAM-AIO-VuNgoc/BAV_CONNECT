@@ -1,0 +1,2023 @@
+{
+ "/": {
+  "url": "http://127.0.0.1:5183/?audit=home#home",
+  "file": "home-390.webp",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   ".header-inner": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 64,
+    "top": 0,
+    "right": 390,
+    "bottom": 64,
+    "left": 0
+   },
+   "main": {
+    "x": 0,
+    "y": 65,
+    "width": 390,
+    "height": 3087.640625,
+    "top": 65,
+    "right": 390,
+    "bottom": 3152.640625,
+    "left": 0
+   },
+   ".hero": {
+    "x": 14.421875,
+    "y": 109,
+    "width": 361.15625,
+    "height": 567.046875,
+    "top": 109,
+    "right": 375.578125,
+    "bottom": 676.046875,
+    "left": 14.421875
+   },
+   ".social-layout": {
+    "x": 14.421875,
+    "y": 775.546875,
+    "width": 361.15625,
+    "height": 2377.09375,
+    "top": 775.546875,
+    "right": 375.578125,
+    "bottom": 3152.640625,
+    "left": 14.421875
+   },
+   ".mobile-nav": {
+    "x": 10,
+    "y": 770,
+    "width": 370,
+    "height": 64,
+    "top": 770,
+    "right": 380,
+    "bottom": 834,
+    "left": 10
+   }
+  },
+  "errors": []
+ },
+ "/feed": {
+  "url": "http://127.0.0.1:5183/?audit=feed#home",
+  "file": "feed-390.webp",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   ".header-inner": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 64,
+    "top": 0,
+    "right": 390,
+    "bottom": 64,
+    "left": 0
+   },
+   "main": {
+    "x": 0,
+    "y": -635,
+    "width": 390,
+    "height": 3087.640625,
+    "top": -635,
+    "right": 390,
+    "bottom": 2452.640625,
+    "left": 0
+   },
+   ".hero": {
+    "x": 14.421875,
+    "y": -591,
+    "width": 361.15625,
+    "height": 567.046875,
+    "top": -591,
+    "right": 375.578125,
+    "bottom": -23.953125,
+    "left": 14.421875
+   },
+   ".social-layout": {
+    "x": 14.421875,
+    "y": 75.546875,
+    "width": 361.15625,
+    "height": 2377.09375,
+    "top": 75.546875,
+    "right": 375.578125,
+    "bottom": 2452.640625,
+    "left": 14.421875
+   },
+   ".mobile-nav": {
+    "x": 10,
+    "y": 770,
+    "width": 370,
+    "height": 64,
+    "top": 770,
+    "right": 380,
+    "bottom": 834,
+    "left": 10
+   }
+  },
+  "errors": []
+ },
+ "/marketplace": {
+  "url": "http://127.0.0.1:5183/?audit=marketplace#marketplace",
+  "file": "marketplace-390.webp",
+  "title": "Chợ sinh viên",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   ".header-inner": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 64,
+    "top": 0,
+    "right": 390,
+    "bottom": 64,
+    "left": 0
+   },
+   "main": {
+    "x": 0,
+    "y": 65,
+    "width": 390,
+    "height": 1602.890625,
+    "top": 65,
+    "right": 390,
+    "bottom": 1667.890625,
+    "left": 0
+   },
+   ".market-controls": {
+    "x": 14.421875,
+    "y": 250.203125,
+    "width": 361.15625,
+    "height": 212,
+    "top": 250.203125,
+    "right": 375.578125,
+    "bottom": 462.203125,
+    "left": 14.421875
+   },
+   ".market-layout": {
+    "x": 14.421875,
+    "y": 479.203125,
+    "width": 361.15625,
+    "height": 1188.6875,
+    "top": 479.203125,
+    "right": 375.578125,
+    "bottom": 1667.890625,
+    "left": 14.421875
+   },
+   ".pegboard": {
+    "x": 14.421875,
+    "y": 541.203125,
+    "width": 361.15625,
+    "height": 1056.6875,
+    "top": 541.203125,
+    "right": 375.578125,
+    "bottom": 1597.890625,
+    "left": 14.421875
+   },
+   ".mobile-nav": {
+    "x": 10,
+    "y": 770,
+    "width": 370,
+    "height": 64,
+    "top": 770,
+    "right": 380,
+    "bottom": 834,
+    "left": 10
+   }
+  },
+  "errors": []
+ },
+ "/marketplace?type=EXCHANGE": {
+  "url": "http://127.0.0.1:5183/?audit=marketplace-type-EXCHANGE#exchange",
+  "file": "marketplace-type-EXCHANGE-390.webp",
+  "title": "Chợ sinh viên",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   ".header-inner": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 64,
+    "top": 0,
+    "right": 390,
+    "bottom": 64,
+    "left": 0
+   },
+   "main": {
+    "x": 0,
+    "y": 65,
+    "width": 390,
+    "height": 1232.328125,
+    "top": 65,
+    "right": 390,
+    "bottom": 1297.328125,
+    "left": 0
+   },
+   ".market-controls": {
+    "x": 14.421875,
+    "y": 250.203125,
+    "width": 361.15625,
+    "height": 212,
+    "top": 250.203125,
+    "right": 375.578125,
+    "bottom": 462.203125,
+    "left": 14.421875
+   },
+   ".market-layout": {
+    "x": 14.421875,
+    "y": 479.203125,
+    "width": 361.15625,
+    "height": 818.125,
+    "top": 479.203125,
+    "right": 375.578125,
+    "bottom": 1297.328125,
+    "left": 14.421875
+   },
+   ".pegboard": {
+    "x": 14.421875,
+    "y": 591.203125,
+    "width": 361.15625,
+    "height": 706.125,
+    "top": 591.203125,
+    "right": 375.578125,
+    "bottom": 1297.328125,
+    "left": 14.421875
+   },
+   ".mobile-nav": {
+    "x": 10,
+    "y": 770,
+    "width": 370,
+    "height": 64,
+    "top": 770,
+    "right": 380,
+    "bottom": 834,
+    "left": 10
+   }
+  },
+  "errors": []
+ },
+ "/marketplace/[id]": {
+  "url": "http://127.0.0.1:5183/?audit=marketplace-id#product/1",
+  "file": "marketplace-id-390.webp",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   ".header-inner": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 64,
+    "top": 0,
+    "right": 390,
+    "bottom": 64,
+    "left": 0
+   },
+   "main": {
+    "x": 0,
+    "y": 65,
+    "width": 390,
+    "height": 1915.28125,
+    "top": 65,
+    "right": 390,
+    "bottom": 1980.28125,
+    "left": 0
+   },
+   ".pegboard": {
+    "x": 14.421875,
+    "y": 1624.71875,
+    "width": 361.15625,
+    "height": 355.5625,
+    "top": 1624.71875,
+    "right": 375.578125,
+    "bottom": 1980.28125,
+    "left": 14.421875
+   },
+   ".mobile-nav": {
+    "x": 10,
+    "y": 770,
+    "width": 370,
+    "height": 64,
+    "top": 770,
+    "right": 380,
+    "bottom": 834,
+    "left": 10
+   }
+  },
+  "errors": []
+ },
+ "/marketplace/new": {
+  "url": "http://127.0.0.1:5183/?audit=marketplace-new#home",
+  "file": "marketplace-new-390.webp",
+  "title": "Đăng vật phẩm mới",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   ".header-inner": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 64,
+    "top": 0,
+    "right": 390,
+    "bottom": 64,
+    "left": 0
+   },
+   "main": {
+    "x": 0,
+    "y": 65,
+    "width": 390,
+    "height": 3087.640625,
+    "top": 65,
+    "right": 390,
+    "bottom": 3152.640625,
+    "left": 0
+   },
+   ".hero": {
+    "x": 14.421875,
+    "y": 109,
+    "width": 361.15625,
+    "height": 567.046875,
+    "top": 109,
+    "right": 375.578125,
+    "bottom": 676.046875,
+    "left": 14.421875
+   },
+   ".social-layout": {
+    "x": 14.421875,
+    "y": 775.546875,
+    "width": 361.15625,
+    "height": 2377.09375,
+    "top": 775.546875,
+    "right": 375.578125,
+    "bottom": 3152.640625,
+    "left": 14.421875
+   },
+   ".mobile-nav": {
+    "x": 10,
+    "y": 770,
+    "width": 370,
+    "height": 64,
+    "top": 770,
+    "right": 380,
+    "bottom": 834,
+    "left": 10
+   }
+  },
+  "errors": []
+ },
+ "/marketplace/[id]/edit": {
+  "url": "http://127.0.0.1:5183/?audit=marketplace-id-edit#dashboard",
+  "file": "marketplace-id-edit-390.webp",
+  "title": "Chỉnh sửa vật phẩm",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   ".header-inner": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 64,
+    "top": 0,
+    "right": 390,
+    "bottom": 64,
+    "left": 0
+   },
+   "main": {
+    "x": 0,
+    "y": 65,
+    "width": 390,
+    "height": 2095.8125,
+    "top": 65,
+    "right": 390,
+    "bottom": 2160.8125,
+    "left": 0
+   },
+   ".pegboard": {
+    "x": 14.421875,
+    "y": 1736.25,
+    "width": 361.15625,
+    "height": 424.5625,
+    "top": 1736.25,
+    "right": 375.578125,
+    "bottom": 2160.8125,
+    "left": 14.421875
+   },
+   ".mobile-nav": {
+    "x": 10,
+    "y": 770,
+    "width": 370,
+    "height": 64,
+    "top": 770,
+    "right": 380,
+    "bottom": 834,
+    "left": 10
+   }
+  },
+  "errors": []
+ },
+ "/posts/[id]": {
+  "url": "http://127.0.0.1:5183/?audit=posts-id#post/s-1",
+  "file": "posts-id-390.webp",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   ".header-inner": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 64,
+    "top": 0,
+    "right": 390,
+    "bottom": 64,
+    "left": 0
+   },
+   "main": {
+    "x": 0,
+    "y": 65,
+    "width": 390,
+    "height": 288.796875,
+    "top": 65,
+    "right": 390,
+    "bottom": 353.796875,
+    "left": 0
+   },
+   ".mobile-nav": {
+    "x": 10,
+    "y": 770,
+    "width": 370,
+    "height": 64,
+    "top": 770,
+    "right": 380,
+    "bottom": 834,
+    "left": 10
+   }
+  },
+  "errors": []
+ },
+ "/posts/new": {
+  "url": "http://127.0.0.1:5183/?audit=posts-new#home",
+  "file": "posts-new-390.webp",
+  "title": "Tạo bài đăng",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   ".header-inner": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 64,
+    "top": 0,
+    "right": 390,
+    "bottom": 64,
+    "left": 0
+   },
+   "main": {
+    "x": 0,
+    "y": 65,
+    "width": 390,
+    "height": 3627.515625,
+    "top": 65,
+    "right": 390,
+    "bottom": 3692.515625,
+    "left": 0
+   },
+   ".hero": {
+    "x": 14.421875,
+    "y": 109,
+    "width": 361.15625,
+    "height": 567.046875,
+    "top": 109,
+    "right": 375.578125,
+    "bottom": 676.046875,
+    "left": 14.421875
+   },
+   ".social-layout": {
+    "x": 14.421875,
+    "y": 775.546875,
+    "width": 361.15625,
+    "height": 2916.96875,
+    "top": 775.546875,
+    "right": 375.578125,
+    "bottom": 3692.515625,
+    "left": 14.421875
+   },
+   ".mobile-nav": {
+    "x": 10,
+    "y": 770,
+    "width": 370,
+    "height": 64,
+    "top": 770,
+    "right": 380,
+    "bottom": 834,
+    "left": 10
+   }
+  },
+  "errors": []
+ },
+ "/posts/[id]/edit": {
+  "url": "http://127.0.0.1:5183/?audit=posts-id-edit#post/s-1",
+  "file": "posts-id-edit-390.webp",
+  "title": "Chỉnh sửa bài viết",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   ".header-inner": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 64,
+    "top": 0,
+    "right": 390,
+    "bottom": 64,
+    "left": 0
+   },
+   "main": {
+    "x": 0,
+    "y": 65,
+    "width": 390,
+    "height": 288.796875,
+    "top": 65,
+    "right": 390,
+    "bottom": 353.796875,
+    "left": 0
+   },
+   ".mobile-nav": {
+    "x": 10,
+    "y": 770,
+    "width": 370,
+    "height": 64,
+    "top": 770,
+    "right": 380,
+    "bottom": 834,
+    "left": 10
+   }
+  },
+  "errors": []
+ },
+ "/groups": {
+  "url": "http://127.0.0.1:5183/?audit=groups#community",
+  "file": "groups-390.webp",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   ".header-inner": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 64,
+    "top": 0,
+    "right": 390,
+    "bottom": 64,
+    "left": 0
+   },
+   "main": {
+    "x": 0,
+    "y": 65,
+    "width": 390,
+    "height": 698,
+    "top": 65,
+    "right": 390,
+    "bottom": 763,
+    "left": 0
+   },
+   ".mobile-nav": {
+    "x": 10,
+    "y": 770,
+    "width": 370,
+    "height": 64,
+    "top": 770,
+    "right": 380,
+    "bottom": 834,
+    "left": 10
+   }
+  },
+  "errors": []
+ },
+ "/groups/[id]": {
+  "url": "http://127.0.0.1:5183/?audit=groups-id#community",
+  "file": "groups-id-390.webp",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   ".header-inner": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 64,
+    "top": 0,
+    "right": 390,
+    "bottom": 64,
+    "left": 0
+   },
+   "main": {
+    "x": 0,
+    "y": 65,
+    "width": 390,
+    "height": 698,
+    "top": 65,
+    "right": 390,
+    "bottom": 763,
+    "left": 0
+   },
+   ".mobile-nav": {
+    "x": 10,
+    "y": 770,
+    "width": 370,
+    "height": 64,
+    "top": 770,
+    "right": 380,
+    "bottom": 834,
+    "left": 10
+   }
+  },
+  "errors": []
+ },
+ "/groups/new": {
+  "url": "http://127.0.0.1:5183/?audit=groups-new#community",
+  "file": "groups-new-390.webp",
+  "title": "Tạo nhóm cộng đồng",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   ".header-inner": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 64,
+    "top": 0,
+    "right": 390,
+    "bottom": 64,
+    "left": 0
+   },
+   "main": {
+    "x": 0,
+    "y": 65,
+    "width": 390,
+    "height": 698,
+    "top": 65,
+    "right": 390,
+    "bottom": 763,
+    "left": 0
+   },
+   ".mobile-nav": {
+    "x": 10,
+    "y": 770,
+    "width": 370,
+    "height": 64,
+    "top": 770,
+    "right": 380,
+    "bottom": 834,
+    "left": 10
+   }
+  },
+  "errors": []
+ },
+ "/messages": {
+  "url": "http://127.0.0.1:5183/?audit=messages#messages",
+  "file": "messages-390.webp",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   ".header-inner": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 64,
+    "top": 0,
+    "right": 390,
+    "bottom": 64,
+    "left": 0
+   },
+   "main": {
+    "x": 0,
+    "y": 65,
+    "width": 390,
+    "height": 698,
+    "top": 65,
+    "right": 390,
+    "bottom": 763,
+    "left": 0
+   },
+   ".mobile-nav": {
+    "x": 10,
+    "y": 770,
+    "width": 370,
+    "height": 64,
+    "top": 770,
+    "right": 380,
+    "bottom": 834,
+    "left": 10
+   }
+  },
+  "errors": []
+ },
+ "/messages/[id]": {
+  "url": "http://127.0.0.1:5183/?audit=messages-id#messages",
+  "file": "messages-id-390.webp",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   ".header-inner": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 64,
+    "top": 0,
+    "right": 390,
+    "bottom": 64,
+    "left": 0
+   },
+   "main": {
+    "x": 0,
+    "y": 65,
+    "width": 390,
+    "height": 698,
+    "top": 65,
+    "right": 390,
+    "bottom": 763,
+    "left": 0
+   },
+   ".mobile-nav": {
+    "x": 10,
+    "y": 770,
+    "width": 370,
+    "height": 64,
+    "top": 770,
+    "right": 380,
+    "bottom": 834,
+    "left": 10
+   }
+  },
+  "errors": []
+ },
+ "/matching": {
+  "url": "http://127.0.0.1:5183/?audit=matching#matches",
+  "file": "matching-390.webp",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   ".header-inner": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 64,
+    "top": 0,
+    "right": 390,
+    "bottom": 64,
+    "left": 0
+   },
+   "main": {
+    "x": 0,
+    "y": 65,
+    "width": 390,
+    "height": 993.765625,
+    "top": 65,
+    "right": 390,
+    "bottom": 1058.765625,
+    "left": 0
+   },
+   ".pegboard": {
+    "x": 14.421875,
+    "y": 407.203125,
+    "width": 361.15625,
+    "height": 381.5625,
+    "top": 407.203125,
+    "right": 375.578125,
+    "bottom": 788.765625,
+    "left": 14.421875
+   },
+   ".mobile-nav": {
+    "x": 10,
+    "y": 770,
+    "width": 370,
+    "height": 64,
+    "top": 770,
+    "right": 380,
+    "bottom": 834,
+    "left": 10
+   }
+  },
+  "errors": []
+ },
+ "/notifications": {
+  "url": "http://127.0.0.1:5183/?audit=notifications#notifications",
+  "file": "notifications-390.webp",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   ".header-inner": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 64,
+    "top": 0,
+    "right": 390,
+    "bottom": 64,
+    "left": 0
+   },
+   "main": {
+    "x": 0,
+    "y": 65,
+    "width": 390,
+    "height": 534.765625,
+    "top": 65,
+    "right": 390,
+    "bottom": 599.765625,
+    "left": 0
+   },
+   ".mobile-nav": {
+    "x": 10,
+    "y": 770,
+    "width": 370,
+    "height": 64,
+    "top": 770,
+    "right": 380,
+    "bottom": 834,
+    "left": 10
+   }
+  },
+  "errors": []
+ },
+ "/profile": {
+  "url": "http://127.0.0.1:5183/?audit=profile#dashboard",
+  "file": "profile-390.webp",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   ".header-inner": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 64,
+    "top": 0,
+    "right": 390,
+    "bottom": 64,
+    "left": 0
+   },
+   "main": {
+    "x": 0,
+    "y": 65,
+    "width": 390,
+    "height": 2053.328125,
+    "top": 65,
+    "right": 390,
+    "bottom": 2118.328125,
+    "left": 0
+   },
+   ".pegboard": {
+    "x": 14.421875,
+    "y": 1736.25,
+    "width": 361.15625,
+    "height": 382.078125,
+    "top": 1736.25,
+    "right": 375.578125,
+    "bottom": 2118.328125,
+    "left": 14.421875
+   },
+   ".mobile-nav": {
+    "x": 10,
+    "y": 770,
+    "width": 370,
+    "height": 64,
+    "top": 770,
+    "right": 380,
+    "bottom": 834,
+    "left": 10
+   }
+  },
+  "errors": []
+ },
+ "/profiles/[id]": {
+  "url": "http://127.0.0.1:5183/?audit=profiles-id#profile/Lan%20Chi",
+  "file": "profiles-id-390.webp",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   ".header-inner": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 64,
+    "top": 0,
+    "right": 390,
+    "bottom": 64,
+    "left": 0
+   },
+   "main": {
+    "x": 0,
+    "y": 65,
+    "width": 390,
+    "height": 1067.046875,
+    "top": 65,
+    "right": 390,
+    "bottom": 1132.046875,
+    "left": 0
+   },
+   ".pegboard": {
+    "x": 14.421875,
+    "y": 918.96875,
+    "width": 361.15625,
+    "height": 213.078125,
+    "top": 918.96875,
+    "right": 375.578125,
+    "bottom": 1132.046875,
+    "left": 14.421875
+   },
+   ".mobile-nav": {
+    "x": 10,
+    "y": 770,
+    "width": 370,
+    "height": 64,
+    "top": 770,
+    "right": 380,
+    "bottom": 834,
+    "left": 10
+   }
+  },
+  "errors": []
+ },
+ "/profile/items": {
+  "url": "http://127.0.0.1:5183/?audit=profile-items#dashboard",
+  "file": "profile-items-390.webp",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   ".header-inner": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 64,
+    "top": 0,
+    "right": 390,
+    "bottom": 64,
+    "left": 0
+   },
+   "main": {
+    "x": 0,
+    "y": -433,
+    "width": 390,
+    "height": 2053.328125,
+    "top": -433,
+    "right": 390,
+    "bottom": 1620.328125,
+    "left": 0
+   },
+   ".pegboard": {
+    "x": 14.421875,
+    "y": 1238.25,
+    "width": 361.15625,
+    "height": 382.078125,
+    "top": 1238.25,
+    "right": 375.578125,
+    "bottom": 1620.328125,
+    "left": 14.421875
+   },
+   ".mobile-nav": {
+    "x": 10,
+    "y": 770,
+    "width": 370,
+    "height": 64,
+    "top": 770,
+    "right": 380,
+    "bottom": 834,
+    "left": 10
+   }
+  },
+  "errors": []
+ },
+ "/profile/posts": {
+  "url": "http://127.0.0.1:5183/?audit=profile-posts#dashboard",
+  "file": "profile-posts-390.webp",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   ".header-inner": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 64,
+    "top": 0,
+    "right": 390,
+    "bottom": 64,
+    "left": 0
+   },
+   "main": {
+    "x": 0,
+    "y": -433,
+    "width": 390,
+    "height": 1553.328125,
+    "top": -433,
+    "right": 390,
+    "bottom": 1120.328125,
+    "left": 0
+   },
+   ".mobile-nav": {
+    "x": 10,
+    "y": 770,
+    "width": 370,
+    "height": 64,
+    "top": 770,
+    "right": 380,
+    "bottom": 834,
+    "left": 10
+   }
+  },
+  "errors": []
+ },
+ "/favorites": {
+  "url": "http://127.0.0.1:5183/?audit=favorites#favorites",
+  "file": "favorites-390.webp",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   ".header-inner": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 64,
+    "top": 0,
+    "right": 390,
+    "bottom": 64,
+    "left": 0
+   },
+   "main": {
+    "x": 0,
+    "y": 65,
+    "width": 390,
+    "height": 949.765625,
+    "top": 65,
+    "right": 390,
+    "bottom": 1014.765625,
+    "left": 0
+   },
+   ".pegboard": {
+    "x": 14.421875,
+    "y": 632.6875,
+    "width": 361.15625,
+    "height": 382.078125,
+    "top": 632.6875,
+    "right": 375.578125,
+    "bottom": 1014.765625,
+    "left": 14.421875
+   },
+   ".mobile-nav": {
+    "x": 10,
+    "y": 770,
+    "width": 370,
+    "height": 64,
+    "top": 770,
+    "right": 380,
+    "bottom": 834,
+    "left": 10
+   }
+  },
+  "errors": []
+ },
+ "/profile/badges": {
+  "url": "http://127.0.0.1:5183/?audit=profile-badges#dashboard",
+  "file": "profile-badges-390.webp",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   ".header-inner": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 64,
+    "top": 0,
+    "right": 390,
+    "bottom": 64,
+    "left": 0
+   },
+   "main": {
+    "x": 0,
+    "y": -433,
+    "width": 390,
+    "height": 1680.25,
+    "top": -433,
+    "right": 390,
+    "bottom": 1247.25,
+    "left": 0
+   },
+   ".mobile-nav": {
+    "x": 10,
+    "y": 770,
+    "width": 370,
+    "height": 64,
+    "top": 770,
+    "right": 380,
+    "bottom": 834,
+    "left": 10
+   }
+  },
+  "errors": []
+ },
+ "/profile/edit": {
+  "url": "http://127.0.0.1:5183/?audit=profile-edit#dashboard",
+  "file": "profile-edit-390.webp",
+  "title": "Chỉnh sửa hồ sơ",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   ".header-inner": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 64,
+    "top": 0,
+    "right": 390,
+    "bottom": 64,
+    "left": 0
+   },
+   "main": {
+    "x": 0,
+    "y": 65,
+    "width": 390,
+    "height": 2053.328125,
+    "top": 65,
+    "right": 390,
+    "bottom": 2118.328125,
+    "left": 0
+   },
+   ".pegboard": {
+    "x": 14.421875,
+    "y": 1736.25,
+    "width": 361.15625,
+    "height": 382.078125,
+    "top": 1736.25,
+    "right": 375.578125,
+    "bottom": 2118.328125,
+    "left": 14.421875
+   },
+   ".mobile-nav": {
+    "x": 10,
+    "y": 770,
+    "width": 370,
+    "height": 64,
+    "top": 770,
+    "right": 380,
+    "bottom": 834,
+    "left": 10
+   }
+  },
+  "errors": []
+ },
+ "/profile/security": {
+  "url": "http://127.0.0.1:5183/?audit=profile-security#dashboard",
+  "file": "profile-security-390.webp",
+  "title": "Bảo mật tài khoản",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   ".header-inner": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 64,
+    "top": 0,
+    "right": 390,
+    "bottom": 64,
+    "left": 0
+   },
+   "main": {
+    "x": 0,
+    "y": 65,
+    "width": 390,
+    "height": 2053.328125,
+    "top": 65,
+    "right": 390,
+    "bottom": 2118.328125,
+    "left": 0
+   },
+   ".pegboard": {
+    "x": 14.421875,
+    "y": 1736.25,
+    "width": 361.15625,
+    "height": 382.078125,
+    "top": 1736.25,
+    "right": 375.578125,
+    "bottom": 2118.328125,
+    "left": 14.421875
+   },
+   ".mobile-nav": {
+    "x": 10,
+    "y": 770,
+    "width": 370,
+    "height": 64,
+    "top": 770,
+    "right": 380,
+    "bottom": 834,
+    "left": 10
+   }
+  },
+  "errors": []
+ },
+ "/change-password": {
+  "url": "http://127.0.0.1:5183/?audit=change-password#dashboard",
+  "file": "change-password-390.webp",
+  "title": "Đổi mật khẩu",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   ".header-inner": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 64,
+    "top": 0,
+    "right": 390,
+    "bottom": 64,
+    "left": 0
+   },
+   "main": {
+    "x": 0,
+    "y": 65,
+    "width": 390,
+    "height": 2053.328125,
+    "top": 65,
+    "right": 390,
+    "bottom": 2118.328125,
+    "left": 0
+   },
+   ".pegboard": {
+    "x": 14.421875,
+    "y": 1736.25,
+    "width": 361.15625,
+    "height": 382.078125,
+    "top": 1736.25,
+    "right": 375.578125,
+    "bottom": 2118.328125,
+    "left": 14.421875
+   },
+   ".mobile-nav": {
+    "x": 10,
+    "y": 770,
+    "width": 370,
+    "height": 64,
+    "top": 770,
+    "right": 380,
+    "bottom": 834,
+    "left": 10
+   }
+  },
+  "errors": []
+ },
+ "/trades": {
+  "url": "http://127.0.0.1:5183/?audit=trades#offers",
+  "file": "trades-390.webp",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   ".header-inner": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 64,
+    "top": 0,
+    "right": 390,
+    "bottom": 64,
+    "left": 0
+   },
+   "main": {
+    "x": 0,
+    "y": 65,
+    "width": 390,
+    "height": 869.453125,
+    "top": 65,
+    "right": 390,
+    "bottom": 934.453125,
+    "left": 0
+   },
+   ".pegboard": {
+    "x": 14.421875,
+    "y": 520.375,
+    "width": 361.15625,
+    "height": 414.078125,
+    "top": 520.375,
+    "right": 375.578125,
+    "bottom": 934.453125,
+    "left": 14.421875
+   },
+   ".mobile-nav": {
+    "x": 10,
+    "y": 770,
+    "width": 370,
+    "height": 64,
+    "top": 770,
+    "right": 380,
+    "bottom": 834,
+    "left": 10
+   }
+  },
+  "errors": []
+ },
+ "/trades/[id]": {
+  "url": "http://127.0.0.1:5183/?audit=trades-id#offers",
+  "file": "trades-id-390.webp",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   ".header-inner": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 64,
+    "top": 0,
+    "right": 390,
+    "bottom": 64,
+    "left": 0
+   },
+   "main": {
+    "x": 0,
+    "y": 65,
+    "width": 390,
+    "height": 869.453125,
+    "top": 65,
+    "right": 390,
+    "bottom": 934.453125,
+    "left": 0
+   },
+   ".pegboard": {
+    "x": 14.421875,
+    "y": 520.375,
+    "width": 361.15625,
+    "height": 414.078125,
+    "top": 520.375,
+    "right": 375.578125,
+    "bottom": 934.453125,
+    "left": 14.421875
+   },
+   ".mobile-nav": {
+    "x": 10,
+    "y": 770,
+    "width": 370,
+    "height": 64,
+    "top": 770,
+    "right": 380,
+    "bottom": 834,
+    "left": 10
+   }
+  },
+  "errors": []
+ },
+ "/login": {
+  "url": "http://127.0.0.1:5183/?audit=login#login",
+  "file": "login-390.webp",
+  "title": "Chào mừng trở lại!",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   "main": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 844,
+    "top": 0,
+    "right": 390,
+    "bottom": 844,
+    "left": 0
+   },
+   ".auth-card": {
+    "x": 15,
+    "y": 138.65625,
+    "width": 360,
+    "height": 610.671875,
+    "top": 138.65625,
+    "right": 375,
+    "bottom": 749.328125,
+    "left": 15
+   }
+  },
+  "errors": []
+ },
+ "/register": {
+  "url": "http://127.0.0.1:5183/?audit=register#register",
+  "file": "register-390.webp",
+  "title": "Tạo tài khoản",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   "main": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 844,
+    "top": 0,
+    "right": 390,
+    "bottom": 844,
+    "left": 0
+   },
+   ".auth-card": {
+    "x": 15,
+    "y": 69.765625,
+    "width": 360,
+    "height": 748.46875,
+    "top": 69.765625,
+    "right": 375,
+    "bottom": 818.234375,
+    "left": 15
+   }
+  },
+  "errors": []
+ },
+ "/forgot-password": {
+  "url": "http://127.0.0.1:5183/?audit=forgot-password#forgot-password",
+  "file": "forgot-password-390.webp",
+  "title": "Quên mật khẩu?",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   "main": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 844,
+    "top": 0,
+    "right": 390,
+    "bottom": 844,
+    "left": 0
+   },
+   ".auth-card": {
+    "x": 15,
+    "y": 274.40625,
+    "width": 360,
+    "height": 339.171875,
+    "top": 274.40625,
+    "right": 375,
+    "bottom": 613.578125,
+    "left": 15
+   }
+  },
+  "errors": []
+ },
+ "/verify-email": {
+  "url": "http://127.0.0.1:5183/?audit=verify-email#verify-email",
+  "file": "verify-email-390.webp",
+  "title": "Xác minh email",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   "main": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 844,
+    "top": 0,
+    "right": 390,
+    "bottom": 844,
+    "left": 0
+   },
+   ".auth-card": {
+    "x": 15,
+    "y": 245.15625,
+    "width": 360,
+    "height": 397.671875,
+    "top": 245.15625,
+    "right": 375,
+    "bottom": 642.828125,
+    "left": 15
+   }
+  },
+  "errors": []
+ },
+ "/reset-password": {
+  "url": "http://127.0.0.1:5183/?audit=reset-password#reset-password",
+  "file": "reset-password-390.webp",
+  "title": "Đặt lại mật khẩu",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   "main": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 844,
+    "top": 0,
+    "right": 390,
+    "bottom": 844,
+    "left": 0
+   },
+   ".auth-card": {
+    "x": 15,
+    "y": 230.90625,
+    "width": 360,
+    "height": 426.171875,
+    "top": 230.90625,
+    "right": 375,
+    "bottom": 657.078125,
+    "left": 15
+   }
+  },
+  "errors": []
+ },
+ "/google": {
+  "url": "http://127.0.0.1:5183/?audit=google#google-demo",
+  "file": "google-390.webp",
+  "title": "Tiếp tục với Google",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   "main": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 844,
+    "top": 0,
+    "right": 390,
+    "bottom": 844,
+    "left": 0
+   },
+   ".auth-card": {
+    "x": 15,
+    "y": 218.15625,
+    "width": 360,
+    "height": 451.671875,
+    "top": 218.15625,
+    "right": 375,
+    "bottom": 669.828125,
+    "left": 15
+   }
+  },
+  "errors": []
+ },
+ "/demo-access": {
+  "url": "http://127.0.0.1:5183/?audit=demo-access#demo-access",
+  "file": "demo-access-390.webp",
+  "title": "Vào Campus",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   "main": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 844,
+    "top": 0,
+    "right": 390,
+    "bottom": 844,
+    "left": 0
+   },
+   ".auth-card": {
+    "x": 15,
+    "y": 250.515625,
+    "width": 360,
+    "height": 386.96875,
+    "top": 250.515625,
+    "right": 375,
+    "bottom": 637.484375,
+    "left": 15
+   }
+  },
+  "errors": []
+ },
+ "/about": {
+  "url": "http://127.0.0.1:5183/?audit=about#about",
+  "file": "about-390.webp",
+  "title": "Chào mừng đến với\nBAV Connect!",
+  "overflow": 0,
+  "theme": false,
+  "broken": [],
+  "boxes": {
+   "main": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 844,
+    "top": 0,
+    "right": 390,
+    "bottom": 844,
+    "left": 0
+   }
+  },
+  "errors": []
+ },
+ "/terms": {
+  "url": "http://127.0.0.1:5183/?audit=terms#terms",
+  "file": "terms-390.webp",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   ".header-inner": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 64,
+    "top": 0,
+    "right": 390,
+    "bottom": 64,
+    "left": 0
+   },
+   "main": {
+    "x": 0,
+    "y": 65,
+    "width": 390,
+    "height": 693,
+    "top": 65,
+    "right": 390,
+    "bottom": 758,
+    "left": 0
+   },
+   ".mobile-nav": {
+    "x": 10,
+    "y": 770,
+    "width": 370,
+    "height": 64,
+    "top": 770,
+    "right": 380,
+    "bottom": 834,
+    "left": 10
+   }
+  },
+  "errors": []
+ },
+ "/offline": {
+  "url": "http://127.0.0.1:5183/?audit=offline#offline",
+  "file": "offline-390.webp",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   ".header-inner": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 64,
+    "top": 0,
+    "right": 390,
+    "bottom": 64,
+    "left": 0
+   },
+   "main": {
+    "x": 0,
+    "y": 65,
+    "width": 390,
+    "height": 550.390625,
+    "top": 65,
+    "right": 390,
+    "bottom": 615.390625,
+    "left": 0
+   },
+   ".mobile-nav": {
+    "x": 10,
+    "y": 770,
+    "width": 370,
+    "height": 64,
+    "top": 770,
+    "right": 380,
+    "bottom": 834,
+    "left": 10
+   }
+  },
+  "errors": []
+ },
+ "/forbidden": {
+  "url": "http://127.0.0.1:5183/?audit=forbidden#admin",
+  "file": "forbidden-390.webp",
+  "title": "Kết nối bị giới hạn",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   "main": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 519.28125,
+    "top": 0,
+    "right": 390,
+    "bottom": 519.28125,
+    "left": 0
+   }
+  },
+  "errors": []
+ },
+ "URL bất kỳ": {
+  "url": "http://127.0.0.1:5183/?audit=URL-b-t-k#missing-route",
+  "file": "URL-b-t-k-390.webp",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   ".header-inner": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 64,
+    "top": 0,
+    "right": 390,
+    "bottom": 64,
+    "left": 0
+   },
+   "main": {
+    "x": 0,
+    "y": 65,
+    "width": 390,
+    "height": 550.390625,
+    "top": 65,
+    "right": 390,
+    "bottom": 615.390625,
+    "left": 0
+   },
+   ".mobile-nav": {
+    "x": 10,
+    "y": 770,
+    "width": 370,
+    "height": 64,
+    "top": 770,
+    "right": 380,
+    "bottom": 834,
+    "left": 10
+   }
+  },
+  "errors": []
+ },
+ "/admin": {
+  "url": "http://127.0.0.1:5183/?audit=admin#admin",
+  "file": "admin-390.webp",
+  "title": "Tổng quan",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   "main": {
+    "x": 0,
+    "y": 60,
+    "width": 390,
+    "height": 1720,
+    "top": 60,
+    "right": 390,
+    "bottom": 1780,
+    "left": 0
+   }
+  },
+  "errors": []
+ },
+ "/admin/users": {
+  "url": "http://127.0.0.1:5183/?audit=admin-users#admin/users",
+  "file": "admin-users-390.webp",
+  "title": "Người dùng",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   "main": {
+    "x": 0,
+    "y": 60,
+    "width": 390,
+    "height": 709.5,
+    "top": 60,
+    "right": 390,
+    "bottom": 769.5,
+    "left": 0
+   }
+  },
+  "errors": []
+ },
+ "/admin/listings": {
+  "url": "http://127.0.0.1:5183/?audit=admin-listings#admin/listings",
+  "file": "admin-listings-390.webp",
+  "title": "Vật phẩm",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   "main": {
+    "x": 0,
+    "y": 60,
+    "width": 390,
+    "height": 960.75,
+    "top": 60,
+    "right": 390,
+    "bottom": 1020.75,
+    "left": 0
+   }
+  },
+  "errors": []
+ },
+ "/admin/community": {
+  "url": "http://127.0.0.1:5183/?audit=admin-community#admin/community",
+  "file": "admin-community-390.webp",
+  "title": "Cộng đồng",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   "main": {
+    "x": 0,
+    "y": 60,
+    "width": 390,
+    "height": 605.25,
+    "top": 60,
+    "right": 390,
+    "bottom": 665.25,
+    "left": 0
+   }
+  },
+  "errors": []
+ },
+ "/admin/social": {
+  "url": "http://127.0.0.1:5183/?audit=admin-social#admin/social",
+  "file": "admin-social-390.webp",
+  "title": "Bài viết",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   "main": {
+    "x": 0,
+    "y": 60,
+    "width": 390,
+    "height": 908.5,
+    "top": 60,
+    "right": 390,
+    "bottom": 968.5,
+    "left": 0
+   }
+  },
+  "errors": []
+ },
+ "/admin/comments": {
+  "url": "http://127.0.0.1:5183/?audit=admin-comments#admin/comments",
+  "file": "admin-comments-390.webp",
+  "title": "Bình luận",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   "main": {
+    "x": 0,
+    "y": 60,
+    "width": 390,
+    "height": 631,
+    "top": 60,
+    "right": 390,
+    "bottom": 691,
+    "left": 0
+   }
+  },
+  "errors": []
+ },
+ "/admin/transactions": {
+  "url": "http://127.0.0.1:5183/?audit=admin-transactions#admin/transactions",
+  "file": "admin-transactions-390.webp",
+  "title": "Giao dịch",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   "main": {
+    "x": 0,
+    "y": 60,
+    "width": 390,
+    "height": 607,
+    "top": 60,
+    "right": 390,
+    "bottom": 667,
+    "left": 0
+   }
+  },
+  "errors": []
+ },
+ "/admin/reports": {
+  "url": "http://127.0.0.1:5183/?audit=admin-reports#admin/reports",
+  "file": "admin-reports-390.webp",
+  "title": "Báo cáo vi phạm",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   "main": {
+    "x": 0,
+    "y": 60,
+    "width": 390,
+    "height": 534.5,
+    "top": 60,
+    "right": 390,
+    "bottom": 594.5,
+    "left": 0
+   }
+  },
+  "errors": []
+ },
+ "/admin/categories": {
+  "url": "http://127.0.0.1:5183/?audit=admin-categories#admin/categories",
+  "file": "admin-categories-390.webp",
+  "title": "Danh mục",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   "main": {
+    "x": 0,
+    "y": 60,
+    "width": 390,
+    "height": 753.5,
+    "top": 60,
+    "right": 390,
+    "bottom": 813.5,
+    "left": 0
+   }
+  },
+  "errors": []
+ },
+ "/admin/audit": {
+  "url": "http://127.0.0.1:5183/?audit=admin-audit#admin/audit",
+  "file": "admin-audit-390.webp",
+  "title": "Nhật ký hoạt động",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   "main": {
+    "x": 0,
+    "y": 60,
+    "width": 390,
+    "height": 424,
+    "top": 60,
+    "right": 390,
+    "bottom": 484,
+    "left": 0
+   }
+  },
+  "errors": []
+ },
+ "/admin/settings": {
+  "url": "http://127.0.0.1:5183/?audit=admin-settings#admin/settings",
+  "file": "admin-settings-390.webp",
+  "title": "Cài đặt",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   "main": {
+    "x": 0,
+    "y": 60,
+    "width": 390,
+    "height": 827,
+    "top": 60,
+    "right": 390,
+    "bottom": 887,
+    "left": 0
+   }
+  },
+  "errors": []
+ },
+ "/system-error": {
+  "url": "http://127.0.0.1:5183/?audit=system-error#home",
+  "file": "system-error-390.webp",
+  "title": "Kết nối gặp trục trặc",
+  "overflow": 0,
+  "theme": true,
+  "broken": [],
+  "boxes": {
+   "main": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 506.390625,
+    "top": 0,
+    "right": 390,
+    "bottom": 506.390625,
+    "left": 0
+   }
+  },
+  "errors": []
+ }
+}
