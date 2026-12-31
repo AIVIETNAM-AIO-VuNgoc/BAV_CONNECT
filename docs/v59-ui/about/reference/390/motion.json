@@ -1,0 +1,243 @@
+{
+  "w": 390,
+  "h": 844,
+  "statuses": [
+    200,
+    200
+  ],
+  "frames": {
+    "power": {
+      "label": "Màn hình khóa",
+      "prompt": "",
+      "viewport": [
+        0,
+        82.81,
+        390,
+        655.19
+      ],
+      "overflow": 0,
+      "broken": [],
+      "nodes": [
+        [
+          "0",
+          "lock",
+          65.19,
+          188.96,
+          259.62,
+          442.89
+        ]
+      ]
+    },
+    "unlock": {
+      "label": "Màn hình chính",
+      "prompt": "",
+      "viewport": [
+        0,
+        82.81,
+        390,
+        655.19
+      ],
+      "overflow": 0,
+      "broken": [],
+      "nodes": [
+        [
+          "0",
+          "apps",
+          45.21,
+          154.88,
+          299.57,
+          511.04
+        ]
+      ]
+    },
+    "launch": {
+      "label": "Đang mở ứng dụng…",
+      "prompt": "",
+      "viewport": [
+        0,
+        82.81,
+        390,
+        655.19
+      ],
+      "overflow": 0,
+      "broken": [],
+      "nodes": [
+        [
+          "0",
+          "apps",
+          38.58,
+          143.57,
+          312.83,
+          533.66
+        ]
+      ]
+    },
+    "depart": {
+      "label": "Đang truyền tín hiệu Wi-Fi…",
+      "prompt": "Theo tín hiệu đến Thành viên 01",
+      "viewport": [
+        0,
+        82.81,
+        390,
+        655.19
+      ],
+      "overflow": 0,
+      "broken": [],
+      "nodes": [
+        [
+          "0",
+          "detail",
+          121.12,
+          284.37,
+          147.76,
+          252.07
+        ],
+        [
+          "1",
+          "off",
+          372.64,
+          812.88,
+          277.41,
+          193.42
+        ]
+      ]
+    },
+    "signal": {
+      "label": "Đang truyền tín hiệu Wi-Fi…",
+      "prompt": "Theo tín hiệu đến Thành viên 01",
+      "viewport": [
+        0,
+        82.81,
+        390,
+        655.19
+      ],
+      "overflow": 0,
+      "broken": [],
+      "nodes": [
+        [
+          "0",
+          "hello",
+          35.22,
+          128.37,
+          118.74,
+          202.74
+        ],
+        [
+          "1",
+          "off",
+          232.57,
+          544.84,
+          212.89,
+          142.95
+        ]
+      ]
+    },
+    "approach": {
+      "label": "Đang truyền tín hiệu Wi-Fi…",
+      "prompt": "Theo tín hiệu đến Thành viên 01",
+      "viewport": [
+        0,
+        82.81,
+        390,
+        655.19
+      ],
+      "overflow": 0,
+      "broken": [],
+      "nodes": [
+        [
+          "0",
+          "hello",
+          -114.1,
+          -54.18,
+          124.1,
+          211.04
+        ],
+        [
+          "1",
+          "off",
+          81.64,
+          363.05,
+          206.55,
+          135.24
+        ],
+        [
+          "2",
+          "off",
+          -241.77,
+          746.52,
+          214.88,
+          162.27
+        ]
+      ]
+    },
+    "arrival": {
+      "label": "Đang truyền tín hiệu Wi-Fi…",
+      "prompt": "Theo tín hiệu đến Thành viên 01",
+      "viewport": [
+        0,
+        82.81,
+        390,
+        655.19
+      ],
+      "overflow": 0,
+      "broken": [],
+      "nodes": [
+        [
+          "0",
+          "hello",
+          -135.14,
+          -123.45,
+          133.62,
+          227.82
+        ],
+        [
+          "1",
+          "hello",
+          79.51,
+          334.84,
+          230.98,
+          151.12
+        ],
+        [
+          "2",
+          "off",
+          -270.55,
+          767.67,
+          227.96,
+          164.48
+        ]
+      ]
+    },
+    "zoom": {
+      "label": "Đang mở hồ sơ…",
+      "prompt": "",
+      "viewport": [
+        0,
+        82.81,
+        390,
+        655.19
+      ],
+      "overflow": 0,
+      "broken": [],
+      "nodes": [
+        [
+          "0",
+          "hello",
+          -234.64,
+          -284.01,
+          169.86,
+          289.77
+        ],
+        [
+          "1",
+          "detail",
+          41.57,
+          310.02,
+          306.86,
+          200.76
+        ]
+      ]
+    }
+  },
+  "errors": []
+}

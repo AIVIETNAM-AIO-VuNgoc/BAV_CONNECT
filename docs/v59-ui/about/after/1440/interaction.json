@@ -1,0 +1,36 @@
+{
+  "w": 1440,
+  "h": 900,
+  "statuses": [
+    200,
+    200
+  ],
+  "checks": {
+    "initial": true,
+    "trackpad-one-step": true,
+    "arrow-up": true,
+    "lock": true,
+    "unlock": true,
+    "open": true,
+    "music-on-gesture": true,
+    "fade-out": true,
+    "muted": true,
+    "fade-in": true,
+    "playing": true,
+    "flight-in-progress": true,
+    "signal-canvas": true,
+    "single-arrival": true,
+    "rewind-start": true,
+    "rewind-complete": true,
+    "end": true,
+    "final-focus": true,
+    "home": true,
+    "reduced": true,
+    "resize": true,
+    "resize-step": true,
+    "route-exit": true,
+    "released": true,
+    "console-clean": true
+  },
+  "errors": []
+}

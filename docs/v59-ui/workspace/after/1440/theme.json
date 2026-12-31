@@ -1,0 +1,37 @@
+{
+  "checks": {
+    "dark-ready": true,
+    "dark-names": [
+      "campus-day-fade-in",
+      "campus-day-hold",
+      "celestial-rise",
+      "celestial-set"
+    ],
+    "dark-class": true,
+    "dark-sampled": 4,
+    "dark-applied": true,
+    "persist": true,
+    "light-ready": true,
+    "light-names": [
+      "campus-day-fade-in",
+      "campus-day-hold",
+      "celestial-rise",
+      "celestial-set"
+    ],
+    "light-class": true,
+    "light-sampled": 4,
+    "light-applied": true,
+    "reduced": true,
+    "fallback": true,
+    "fallback-clean": true,
+    "system-dark": true,
+    "system-light": true,
+    "admin-transition": true,
+    "admin-changed": true,
+    "admin-restore": true,
+    "login-transition": true,
+    "login-changed": true,
+    "login-restore": true
+  },
+  "errors": []
+}

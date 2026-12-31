@@ -1,0 +1,420 @@
+.native-main {
+  padding-top: 0;
+  min-height: 60vh;
+}
+.native-main fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+.native-main :where(form) label,
+dialog label {
+  display: block;
+  margin: 12px 0 6px;
+}
+.native-main
+  :where(form)
+  label
+  > input:not([type="checkbox"]):not([type="range"]),
+.native-main :where(form) label > textarea,
+.native-main :where(form) label > select,
+dialog label > input:not([type="checkbox"]):not([type="range"]),
+dialog label > textarea,
+dialog label > select {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+}
+.native-main :where(form) input,
+.native-main :where(form) textarea,
+.native-main :where(form) select,
+dialog input,
+dialog textarea,
+dialog select {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--panel);
+  color: var(--text);
+  padding: 11px 13px;
+  min-width: 0;
+}
+.native-main [hidden] {
+  display: none !important;
+}
+/* The legacy footer uses intrinsic-width buttons with centered mobile labels. */
+.footer a.footer-link {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  max-width: 100%;
+}
+.account-pop a:hover {
+  color: var(--primary);
+}
+.account-pop a {
+  display: block;
+  padding: 10px 14px;
+  border-radius: 8px;
+}
+.social-side .social-side-link {
+  display: block;
+  text-align: left;
+}
+.market-layout > .grow {
+  min-width: 0;
+}
+.filter-collapse {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+.filter-fields .category-options button {
+  display: block;
+  width: 100%;
+  text-align: left;
+}
+.upload-previews {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+.upload-previews > img,
+.upload-preview img {
+  width: 120px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.upload-preview {
+  max-width: 150px;
+}
+.upload-preview button {
+  font-size: 12px;
+  display: block;
+  margin-top: 8px;
+}
+.attach-menu .attachment-choice {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  padding: 7px;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 10px;
+  font-size: 26px;
+  color: var(--primary);
+}
+.attachment-choice span {
+  font-size: 12px;
+  color: var(--text);
+}
+.attachment-choice input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+}
+.attachment-choice:hover {
+  background: var(--panel);
+}
+.attachment-choice:focus-within {
+  outline: 2px solid var(--primary);
+}
+.community-sidebar,
+.conversation-sidebar {
+  min-width: 0;
+}
+.chat-main {
+  min-width: 0;
+}
+.chat-main > .notice {
+  margin: 4px 12px;
+}
+.profile-avatar-preview {
+  padding: 0;
+  border-radius: 50%;
+  overflow: hidden;
+}
+.profile-avatar-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.auth-google,
+.auth-submit {
+  text-align: center;
+}
+a.auth-submit {
+  display: block;
+}
+.auth-brand {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.ac-nav {
+  text-decoration: none;
+}
+.ac-stats .ac-stat {
+  min-width: 0;
+}
+.ac-settings-form input,
+.ac-settings-form textarea,
+.ac-settings-form select {
+  display: block;
+  width: 100%;
+}
+.ac-settings-form input[type="checkbox"] {
+  display: inline-block;
+  width: auto;
+}
+.ac-header .theme-toggle {
+  flex-shrink: 0;
+}
+.ac-nav-caption {
+  white-space: nowrap;
+}
+/* V59 power-on flash, applied when a device receives the signal. */
+@keyframes story-screen-wake {
+  0% {
+    filter: brightness(0.4);
+  }
+  27% {
+    filter: brightness(1.45);
+  }
+  100% {
+    filter: brightness(1);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .about-story .story-screen[data-wake] {
+    animation: story-screen-wake 760ms ease-out;
+  }
+}
+@media (max-width: 840px) {
+  .native-chat-form {
+    position: relative;
+    flex-shrink: 0;
+  }
+}
+.peg-products > .peg-empty {
+  grid-column: 1 / -1;
+}
+.social-compose-trigger {
+  display: flex;
+  align-items: center;
+}
+.market-nav-popup[hidden] {
+  display: none;
+}
+.profile-position-controls input[type="range"] {
+  width: 100%;
+}
+
+.route-dialog > .panel {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+}
+.route-dialog fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+.route-dialog [hidden] {
+  display: none !important;
+}
+
+.detail .gallery-main > .empty {
+  margin: auto;
+}
+
+/* The V59 status strip was sized by the reset control next to the label. */
+.native-main > .demo > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
+  padding-block: 1px;
+}
+.quick-launcher .launcher-sprite {
+  --sx: 100%;
+  --sy: 0%;
+}
+@media (max-width: 840px) {
+  .native-main > .demo > span {
+    min-height: 30px;
+  }
+}
+
+.profile-cover-preview button,
+.profile-cover-preview img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  object-fit: cover;
+}
+.avatar-crop-frame {
+  padding: 0;
+}
+.position-active:active {
+  cursor: grabbing;
+}
+
+.auth-input-wrap .auth-password-toggle {
+  min-width: 44px;
+  margin-right: -6px;
+  padding: 0;
+  border-radius: 8px;
+}
+.route-dialog .password-field .password-visibility {
+  min-width: 44px;
+  height: 42px;
+  padding: 0;
+}
+.route-dialog .password-field input {
+  padding-right: 56px;
+}
+.auth-input-wrap input::-ms-reveal,
+.password-field input::-ms-reveal {
+  display: none;
+}
+.password-eye {
+  --eye-slash: #b27aff;
+  color: #92a1ff;
+  display: block;
+  pointer-events: none;
+}
+body.light .password-eye {
+  --eye-slash: #3513a2;
+  color: #24106e;
+}
+[aria-pressed="false"] .password-eye-slash {
+  clip-path: inset(0 100% 100% 0);
+}
+@keyframes password-blink {
+  0%,
+  100% {
+    transform: scaleY(1);
+  }
+  42%,
+  50% {
+    transform: scaleY(0.12);
+  }
+}
+@keyframes password-draw-slash {
+  0%,
+  42% {
+    clip-path: inset(0 100% 100% 0);
+  }
+  100% {
+    clip-path: inset(0);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  [aria-busy="true"] .password-eye > g {
+    animation-duration: inherit;
+    animation-timing-function: ease-in-out;
+    animation-fill-mode: both;
+  }
+  [aria-busy="true"] .password-eye-shape {
+    transform-origin: center;
+    animation-name: password-blink;
+  }
+  [aria-busy="true"] .password-eye-slash {
+    animation-name: password-draw-slash;
+  }
+  [aria-busy="true"][aria-pressed="true"] .password-eye > g {
+    animation-direction: reverse;
+  }
+}
+.route-dialog .auth-provider-card + .pixel-btn {
+  margin-block: 12px;
+}
+.profile-cover-preview button,
+.profile-avatar-preview {
+  touch-action: none;
+}
+
+/* Keep V59's empty row visible while wide table headings scroll horizontally. */
+.ac-table-scroll {
+  container-type: inline-size;
+}
+.ac-empty-content {
+  position: sticky;
+  left: 26px;
+  width: min(100%, calc(100cqw - 52px));
+}
+.ac-chart {
+  position: relative;
+}
+.ac-chart-message {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 6px 12px;
+  border: 1px solid var(--ac-border);
+  border-radius: 10px;
+  background: var(--ac-panel);
+  color: var(--ac-muted);
+  font-size: 13px;
+  white-space: nowrap;
+}
+.ac-demo i,
+.ac-workspace-status i {
+  background: var(--ac-muted);
+}
+.ac-setting-row > .ac-badge {
+  flex-shrink: 0;
+}
+@media (max-width: 480px) {
+  .ac-setting-row {
+    flex-wrap: wrap;
+  }
+}
+/* Native dialog supplies focus containment and Escape. Keep the V59 admin frame. */
+body.admin-route:has(dialog.ac-drawer[open]) {
+  overflow: hidden;
+}
+dialog.ac-drawer {
+  margin: 0;
+  padding: 0;
+  max-width: none;
+}
+dialog.ac-drawer:not([open]) {
+  display: none;
+}
+dialog.ac-drawer::backdrop {
+  background: #080d1ab0;
+  backdrop-filter: blur(4px);
+}
+dialog.ac-drawer label > :is(input, textarea, select) {
+  margin: 0;
+  background: var(--ac-bg);
+  border-color: var(--ac-border);
+  color: var(--ac-text);
+}
+#profile-form .profile-cover-editor > label {
+  margin: 0;
+}
+#profile-form .avatar-upload-label {
+  margin: 6px 0 2px;
+}
+.trade-filter .pending-count {
+  box-sizing: content-box;
+  width: 1ch;
+  text-align: center;
+}
+.mobile-more-trigger,
+.mobile-more-row {
+  touch-action: manipulation;
+}

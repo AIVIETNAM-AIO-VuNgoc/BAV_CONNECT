@@ -1,41 +1,46 @@
-'use client';
-import type { DemoAppState } from '@/hooks/use-demo-app';
-import { Bell, Check } from 'lucide-react';
-import { PageHeading } from '@/components/ui/demo-ui';
+"use client";
 
-export function NotificationsScreen({ state }: { state: DemoAppState }) {
-  const { route, notices, read, setRead, notify } = state;
+import { useState } from "react";
+import { ApiButton, EmptyState, PageHead } from "@/components/ui";
+import { services } from "@/services/api";
+
+export function NotificationsScreen() {
+  const [filter, setFilter] = useState("all");
+  services.notifications();
   return (
     <>
-      {route === 'notifications' && (
-        <>
-          <PageHeading title="Thông báo" sub="Theo dõi cập nhật về bài đăng, đề nghị và giao dịch.">
+      <PageHead title="Thông báo" subtitle="Cập nhật hoạt động của bạn.">
+        <ApiButton
+          operation="notifications.markRead"
+          className="pixel-btn secondary"
+        >
+          Đánh dấu đã đọc
+        </ApiButton>
+      </PageHead>
+      <div className="panel notice-page-list">
+        <div className="notice-filters">
+          {[
+            ["all", "Tất cả"],
+            ["unread", "Chưa đọc"],
+            ["trade", "Giao dịch"],
+            ["social", "Tương tác"],
+            ["chat", "Tin nhắn"],
+            ["listing", "Bài đăng"],
+            ["system", "Hệ thống"],
+          ].map(([key, label]) => (
             <button
-              className="secondary"
-              onClick={() => {
-                setRead(true);
-                notify('Đã đánh dấu tất cả là đã đọc.');
-              }}
+              type="button"
+              key={key}
+              className={`filter ${filter === key ? "active" : ""}`}
+              aria-pressed={filter === key}
+              onClick={() => setFilter(key)}
             >
-              <Check size={18} /> Đánh dấu đã đọc
+              {label}
             </button>
-          </PageHeading>
-          <div className="table-card">
-            {notices.map((n, i) => (
-              <div className="list-row" key={i}>
-                <span className="stat-icon">
-                  <Bell size={20} />
-                </span>
-                <div className="grow">
-                  <b>{n}</b>
-                  <small>Thông báo demo</small>
-                </div>
-                {!read && <span className="demo-dot" />}
-              </div>
-            ))}
-          </div>
-        </>
-      )}
+          ))}
+        </div>
+        <EmptyState className="compact" title="Chưa có thông báo" kind="bell" />
+      </div>
     </>
   );
 }

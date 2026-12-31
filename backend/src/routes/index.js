@@ -1,10 +1,11 @@
-import { Router } from 'express';
-import { categoryRoutes } from '../modules/categories/category.routes.js';
-import { listingRoutes } from '../modules/listings/listing.routes.js';
+import express from 'express';
 
-export function apiRoutes(models) {
-  const router = Router();
-  router.use('/categories', categoryRoutes(models.Category));
-  router.use('/listings', listingRoutes(models.Listing));
-  return router;
-}
+const router = express.Router();
+
+// Sau này Codex sẽ import và gắn các route con vào đây:
+// router.use('/auth', authRoutes);
+// router.use('/users', userRoutes);
+// router.use('/posts', postRoutes);
+// router.use('/chats', chatRoutes);
+
+export default router;

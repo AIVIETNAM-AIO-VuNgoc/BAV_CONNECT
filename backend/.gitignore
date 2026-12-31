@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Environment variables (Giữ lại .env.example để team tham khảo)
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Runtime, uploads & temp files
+uploads/
+public/uploads/
+tmp/
+temp/
+
+# Testing & coverage
+coverage/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

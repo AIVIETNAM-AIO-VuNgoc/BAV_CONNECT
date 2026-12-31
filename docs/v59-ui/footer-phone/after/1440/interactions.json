@@ -1,0 +1,33 @@
+{
+  "statuses": [
+    200
+  ],
+  "checks": {
+    "phoneHover": [
+      "none",
+      "1.218274111675127deg",
+      "brightness(1.08)"
+    ],
+    "resetTilt": "0deg",
+    "primaryHover": "rgb(67, 56, 202)",
+    "destinations": [
+      "/marketplace",
+      "/marketplace?type=EXCHANGE",
+      "/groups",
+      "/matching",
+      "/profile",
+      "/messages",
+      "/favorites",
+      "/trades",
+      "/terms",
+      "/about",
+      "/admin"
+    ],
+    ".phone-task-primary": "Chỉnh sửa hồ sơ",
+    ".phone-task[href=\"/profile/security\"]": "Bảo mật tài khoản",
+    ".phone-task[href=\"/change-password\"]": "Đổi mật khẩu",
+    "exchange": "/marketplace?type=EXCHANGE",
+    "profileFromFooter": true
+  },
+  "errors": []
+}

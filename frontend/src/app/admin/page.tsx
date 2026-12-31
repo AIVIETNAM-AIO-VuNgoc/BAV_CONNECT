@@ -1,5 +1,4 @@
-import { Unavailable } from '@/components/layout/unavailable';
-
+import { AdminOverview } from "@/features/admin/admin-screens";
 export default function Page() {
-  return <Unavailable title="Quản trị hệ thống" />;
+  return <AdminOverview />;
 }

@@ -1,0 +1,25 @@
+{
+  "checks": {
+    "lightbox": true,
+    "lightbox-close": true,
+    "tab posts": true,
+    "tab items": true,
+    "items filter": true,
+    "items reset": true,
+    "tab trades": true,
+    "trades filter": true,
+    "trades reset": true,
+    "tab saved": true,
+    "saved filter": true,
+    "saved reset": true,
+    "tab badges": true,
+    "clear filter": true,
+    "category form": true,
+    "empty invalid": true,
+    "no fake success": true,
+    "close form": true,
+    "period": true,
+    "no fake update": true
+  },
+  "errors": []
+}

@@ -1,0 +1,532 @@
+[
+  {
+    "path": "profile",
+    "direct": {
+      "path": "/profile",
+      "active": "Vật phẩm của tôi",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Hồ sơ của tôi"
+    },
+    "refresh": {
+      "path": "/profile",
+      "active": "Vật phẩm của tôi",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Hồ sơ của tôi"
+    },
+    "statuses": [
+      200,
+      200
+    ],
+    "errors": []
+  },
+  {
+    "path": "profile/items",
+    "direct": {
+      "path": "/profile/items",
+      "active": "Vật phẩm của tôi",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Hồ sơ của tôi"
+    },
+    "refresh": {
+      "path": "/profile/items",
+      "active": "Vật phẩm của tôi",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Hồ sơ của tôi"
+    },
+    "statuses": [
+      200,
+      200
+    ],
+    "errors": []
+  },
+  {
+    "path": "profile/posts",
+    "direct": {
+      "path": "/profile/posts",
+      "active": "Bài viết",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Hồ sơ của tôi"
+    },
+    "refresh": {
+      "path": "/profile/posts",
+      "active": "Bài viết",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Hồ sơ của tôi"
+    },
+    "statuses": [
+      200,
+      200
+    ],
+    "errors": []
+  },
+  {
+    "path": "profile/badges",
+    "direct": {
+      "path": "/profile/badges",
+      "active": "Huy hiệu",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Hồ sơ của tôi"
+    },
+    "refresh": {
+      "path": "/profile/badges",
+      "active": "Huy hiệu",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Hồ sơ của tôi"
+    },
+    "statuses": [
+      200,
+      200
+    ],
+    "errors": []
+  },
+  {
+    "path": "profile/trades",
+    "direct": {
+      "path": "/profile/trades",
+      "active": "Giao dịch",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Hồ sơ của tôi"
+    },
+    "refresh": {
+      "path": "/profile/trades",
+      "active": "Giao dịch",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Hồ sơ của tôi"
+    },
+    "statuses": [
+      200,
+      200
+    ],
+    "errors": []
+  },
+  {
+    "path": "profile/saved",
+    "direct": {
+      "path": "/profile/saved",
+      "active": "Đã lưu",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Hồ sơ của tôi"
+    },
+    "refresh": {
+      "path": "/profile/saved",
+      "active": "Đã lưu",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Hồ sơ của tôi"
+    },
+    "statuses": [
+      200,
+      200
+    ],
+    "errors": []
+  },
+  {
+    "path": "profile/edit",
+    "direct": {
+      "path": "/profile/edit",
+      "active": "Vật phẩm của tôi",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "dialog": "Chỉnh sửa hồ sơ",
+      "title": "Hồ sơ của tôi"
+    },
+    "refresh": {
+      "path": "/profile/edit",
+      "active": "Vật phẩm của tôi",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "dialog": "Chỉnh sửa hồ sơ",
+      "title": "Hồ sơ của tôi"
+    },
+    "statuses": [
+      200,
+      200
+    ],
+    "errors": []
+  },
+  {
+    "path": "profile/security",
+    "direct": {
+      "path": "/profile/security",
+      "active": "Vật phẩm của tôi",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "dialog": "Bảo mật tài khoản",
+      "title": "Hồ sơ của tôi"
+    },
+    "refresh": {
+      "path": "/profile/security",
+      "active": "Vật phẩm của tôi",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "dialog": "Bảo mật tài khoản",
+      "title": "Hồ sơ của tôi"
+    },
+    "statuses": [
+      200,
+      200
+    ],
+    "errors": []
+  },
+  {
+    "path": "change-password",
+    "direct": {
+      "path": "/change-password",
+      "active": "Vật phẩm của tôi",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "dialog": "Đổi mật khẩu",
+      "title": "Hồ sơ của tôi"
+    },
+    "refresh": {
+      "path": "/change-password",
+      "active": "Vật phẩm của tôi",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "dialog": "Đổi mật khẩu",
+      "title": "Hồ sơ của tôi"
+    },
+    "statuses": [
+      200,
+      200
+    ],
+    "errors": []
+  },
+  {
+    "path": "trades",
+    "direct": {
+      "path": "/trades",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Giao dịch của tôi"
+    },
+    "refresh": {
+      "path": "/trades",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Giao dịch của tôi"
+    },
+    "statuses": [
+      200,
+      200
+    ],
+    "errors": []
+  },
+  {
+    "path": "favorites",
+    "direct": {
+      "path": "/favorites",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Vật phẩm đã lưu"
+    },
+    "refresh": {
+      "path": "/favorites",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Vật phẩm đã lưu"
+    },
+    "statuses": [
+      200,
+      200
+    ],
+    "errors": []
+  },
+  {
+    "path": "admin",
+    "direct": {
+      "path": "/admin",
+      "active": "Tổng quan",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Tổng quan"
+    },
+    "refresh": {
+      "path": "/admin",
+      "active": "Tổng quan",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Tổng quan"
+    },
+    "statuses": [
+      200,
+      200
+    ],
+    "errors": []
+  },
+  {
+    "path": "admin/users",
+    "direct": {
+      "path": "/admin/users",
+      "active": "Người dùng",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Người dùng"
+    },
+    "refresh": {
+      "path": "/admin/users",
+      "active": "Người dùng",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Người dùng"
+    },
+    "statuses": [
+      200,
+      200
+    ],
+    "errors": []
+  },
+  {
+    "path": "admin/listings",
+    "direct": {
+      "path": "/admin/listings",
+      "active": "Vật phẩm",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Vật phẩm"
+    },
+    "refresh": {
+      "path": "/admin/listings",
+      "active": "Vật phẩm",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Vật phẩm"
+    },
+    "statuses": [
+      200,
+      200
+    ],
+    "errors": []
+  },
+  {
+    "path": "admin/community",
+    "direct": {
+      "path": "/admin/community",
+      "active": "Cộng đồng",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Cộng đồng"
+    },
+    "refresh": {
+      "path": "/admin/community",
+      "active": "Cộng đồng",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Cộng đồng"
+    },
+    "statuses": [
+      200,
+      200
+    ],
+    "errors": []
+  },
+  {
+    "path": "admin/social",
+    "direct": {
+      "path": "/admin/social",
+      "active": "Bài viết",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Bài viết"
+    },
+    "refresh": {
+      "path": "/admin/social",
+      "active": "Bài viết",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Bài viết"
+    },
+    "statuses": [
+      200,
+      200
+    ],
+    "errors": []
+  },
+  {
+    "path": "admin/comments",
+    "direct": {
+      "path": "/admin/comments",
+      "active": "Bình luận",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Bình luận"
+    },
+    "refresh": {
+      "path": "/admin/comments",
+      "active": "Bình luận",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Bình luận"
+    },
+    "statuses": [
+      200,
+      200
+    ],
+    "errors": []
+  },
+  {
+    "path": "admin/transactions",
+    "direct": {
+      "path": "/admin/transactions",
+      "active": "Giao dịch",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Giao dịch"
+    },
+    "refresh": {
+      "path": "/admin/transactions",
+      "active": "Giao dịch",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Giao dịch"
+    },
+    "statuses": [
+      200,
+      200
+    ],
+    "errors": []
+  },
+  {
+    "path": "admin/reports",
+    "direct": {
+      "path": "/admin/reports",
+      "active": "Báo cáo vi phạm",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Báo cáo vi phạm"
+    },
+    "refresh": {
+      "path": "/admin/reports",
+      "active": "Báo cáo vi phạm",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Báo cáo vi phạm"
+    },
+    "statuses": [
+      200,
+      200
+    ],
+    "errors": []
+  },
+  {
+    "path": "admin/categories",
+    "direct": {
+      "path": "/admin/categories",
+      "active": "Danh mục",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Danh mục"
+    },
+    "refresh": {
+      "path": "/admin/categories",
+      "active": "Danh mục",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Danh mục"
+    },
+    "statuses": [
+      200,
+      200
+    ],
+    "errors": []
+  },
+  {
+    "path": "admin/audit",
+    "direct": {
+      "path": "/admin/audit",
+      "active": "Nhật ký hoạt động",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Nhật ký hoạt động"
+    },
+    "refresh": {
+      "path": "/admin/audit",
+      "active": "Nhật ký hoạt động",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Nhật ký hoạt động"
+    },
+    "statuses": [
+      200,
+      200
+    ],
+    "errors": []
+  },
+  {
+    "path": "admin/settings",
+    "direct": {
+      "path": "/admin/settings",
+      "active": "Cài đặt",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Cài đặt"
+    },
+    "refresh": {
+      "path": "/admin/settings",
+      "active": "Cài đặt",
+      "light": true,
+      "overflow": 0,
+      "broken": [],
+      "title": "Cài đặt"
+    },
+    "statuses": [
+      200,
+      200
+    ],
+    "errors": []
+  }
+]

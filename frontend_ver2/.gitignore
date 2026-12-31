@@ -1,9 +1,0 @@
-node_modules/
-.next/
-out/
-*.tsbuildinfo
-.env*
-!.env.example
-coverage/
-playwright-report/
-.DS_Store

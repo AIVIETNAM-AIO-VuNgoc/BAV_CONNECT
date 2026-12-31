@@ -1,0 +1,15 @@
+{
+  "statuses": [
+    200
+  ],
+  "checks": {
+    "phoneHover": [
+      "none",
+      "1.2056107109573286deg",
+      "brightness(1.08)"
+    ],
+    "resetTilt": "0deg",
+    "primaryHover": "rgb(67, 56, 202)"
+  },
+  "errors": []
+}

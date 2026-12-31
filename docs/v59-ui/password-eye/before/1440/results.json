@@ -1,0 +1,33 @@
+{
+  "width": 1440,
+  "height": 900,
+  "checks": {
+    "login": {
+      "controls": 1,
+      "overflow": 0,
+      "light": true
+    },
+    "register": {
+      "controls": 2,
+      "overflow": 0,
+      "light": true
+    },
+    "reset-password": {
+      "controls": 2,
+      "overflow": 0,
+      "light": true
+    },
+    "change-password": {
+      "controls": 3,
+      "overflow": 0,
+      "light": true
+    }
+  },
+  "errors": [],
+  "statuses": [
+    200,
+    200,
+    200,
+    200
+  ]
+}

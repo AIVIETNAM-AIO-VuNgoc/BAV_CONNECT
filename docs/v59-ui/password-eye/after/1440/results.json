@@ -1,0 +1,396 @@
+{
+  "width": 1440,
+  "height": 900,
+  "checks": {
+    "login": {
+      "controls": 1,
+      "overflow": 0,
+      "light": true,
+      "preserved": true,
+      "independent": true,
+      "slashed": true,
+      "during": [
+        {
+          "styles": [
+            [
+              "password-blink",
+              "0.15s",
+              "normal"
+            ],
+            [
+              "password-draw-slash",
+              "0.15s",
+              "normal"
+            ]
+          ],
+          "masked": true,
+          "noText": true
+        },
+        {
+          "styles": [
+            [
+              "password-blink",
+              "0.15s",
+              "reverse"
+            ],
+            [
+              "password-draw-slash",
+              "0.15s",
+              "reverse"
+            ]
+          ],
+          "masked": false,
+          "noText": true
+        }
+      ],
+      "keyboard": true,
+      "labels": [
+        "Hiện mật khẩu",
+        "Ẩn mật khẩu"
+      ],
+      "timings": [
+        [
+          [
+            "password",
+            4
+          ],
+          [
+            "text",
+            161
+          ],
+          [
+            "text",
+            1
+          ],
+          [
+            "password",
+            388
+          ]
+        ]
+      ],
+      "restored": true,
+      "reduced": true,
+      "reducedTiming": [
+        [
+          "text",
+          1
+        ],
+        [
+          "password",
+          388
+        ],
+        [
+          "password",
+          1
+        ],
+        [
+          "text",
+          166
+        ],
+        [
+          "text",
+          1
+        ],
+        [
+          "password",
+          162
+        ]
+      ]
+    },
+    "register": {
+      "controls": 2,
+      "overflow": 0,
+      "light": true,
+      "preserved": true,
+      "independent": true,
+      "slashed": true,
+      "during": [
+        {
+          "styles": [
+            [
+              "password-blink",
+              "0.15s",
+              "normal"
+            ],
+            [
+              "password-draw-slash",
+              "0.15s",
+              "normal"
+            ]
+          ],
+          "masked": true,
+          "noText": true
+        },
+        {
+          "styles": [
+            [
+              "password-blink",
+              "0.15s",
+              "reverse"
+            ],
+            [
+              "password-draw-slash",
+              "0.15s",
+              "reverse"
+            ]
+          ],
+          "masked": false,
+          "noText": true
+        }
+      ],
+      "keyboard": true,
+      "labels": [
+        "Hiện mật khẩu",
+        "Hiện xác nhận mật khẩu",
+        "Ẩn mật khẩu",
+        "Ẩn xác nhận mật khẩu"
+      ],
+      "timings": [
+        [
+          [
+            "password",
+            2
+          ],
+          [
+            "text",
+            153
+          ],
+          [
+            "text",
+            2
+          ],
+          [
+            "password",
+            159
+          ]
+        ],
+        [
+          [
+            "password",
+            1
+          ],
+          [
+            "text",
+            153
+          ],
+          [
+            "text",
+            1
+          ],
+          [
+            "password",
+            181
+          ]
+        ]
+      ],
+      "restored": true
+    },
+    "reset-password": {
+      "controls": 2,
+      "overflow": 0,
+      "light": true,
+      "preserved": true,
+      "independent": true,
+      "slashed": true,
+      "during": [
+        {
+          "styles": [
+            [
+              "password-blink",
+              "0.15s",
+              "normal"
+            ],
+            [
+              "password-draw-slash",
+              "0.15s",
+              "normal"
+            ]
+          ],
+          "masked": true,
+          "noText": true
+        },
+        {
+          "styles": [
+            [
+              "password-blink",
+              "0.15s",
+              "reverse"
+            ],
+            [
+              "password-draw-slash",
+              "0.15s",
+              "reverse"
+            ]
+          ],
+          "masked": false,
+          "noText": true
+        }
+      ],
+      "keyboard": true,
+      "labels": [
+        "Hiện mật khẩu mới",
+        "Hiện xác nhận mật khẩu",
+        "Ẩn mật khẩu mới",
+        "Ẩn xác nhận mật khẩu"
+      ],
+      "timings": [
+        [
+          [
+            "password",
+            3
+          ],
+          [
+            "text",
+            155
+          ],
+          [
+            "text",
+            21
+          ],
+          [
+            "password",
+            157
+          ]
+        ],
+        [
+          [
+            "password",
+            1
+          ],
+          [
+            "text",
+            161
+          ],
+          [
+            "text",
+            1
+          ],
+          [
+            "password",
+            166
+          ]
+        ]
+      ],
+      "restored": true
+    },
+    "change-password": {
+      "controls": 3,
+      "overflow": 0,
+      "light": true,
+      "preserved": true,
+      "independent": true,
+      "slashed": true,
+      "during": [
+        {
+          "styles": [
+            [
+              "password-blink",
+              "0.15s",
+              "normal"
+            ],
+            [
+              "password-draw-slash",
+              "0.15s",
+              "normal"
+            ]
+          ],
+          "masked": true,
+          "noText": true
+        },
+        {
+          "styles": [
+            [
+              "password-blink",
+              "0.15s",
+              "reverse"
+            ],
+            [
+              "password-draw-slash",
+              "0.15s",
+              "reverse"
+            ]
+          ],
+          "masked": false,
+          "noText": true
+        }
+      ],
+      "keyboard": true,
+      "labels": [
+        "Hiện mật khẩu hiện tại",
+        "Hiện mật khẩu mới",
+        "Hiện xác nhận mật khẩu mới",
+        "Ẩn mật khẩu hiện tại",
+        "Ẩn mật khẩu mới",
+        "Ẩn xác nhận mật khẩu mới"
+      ],
+      "timings": [
+        [
+          [
+            "password",
+            3
+          ],
+          [
+            "text",
+            181
+          ],
+          [
+            "text",
+            4
+          ],
+          [
+            "password",
+            159
+          ]
+        ],
+        [
+          [
+            "password",
+            2
+          ],
+          [
+            "text",
+            154
+          ],
+          [
+            "text",
+            2
+          ],
+          [
+            "password",
+            155
+          ]
+        ],
+        [
+          [
+            "password",
+            2
+          ],
+          [
+            "text",
+            154
+          ],
+          [
+            "text",
+            2
+          ],
+          [
+            "password",
+            155
+          ]
+        ]
+      ],
+      "restored": true
+    }
+  },
+  "errors": [],
+  "statuses": [
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200
+  ]
+}
